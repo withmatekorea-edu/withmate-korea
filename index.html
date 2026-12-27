@@ -3,6 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- wm-scroll-guard (2026-12-27): a fresh visit or reload without a #hash always opens at the top (hero).
+     An explicit #hash entry keeps its anchored section, and back/forward keeps the browser's own scroll restoration. -->
+<script id="wm-scroll-guard">
+(function () {
+  try {
+    var de = document.documentElement;
+    function instant(fn) {
+      var prev = de.style.scrollBehavior;
+      de.style.scrollBehavior = "auto";
+      void de.offsetHeight;
+      try { fn(); } catch (e) {}
+      de.style.scrollBehavior = prev;
+    }
+    function toTop() {
+      instant(function () {
+        try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }
+        catch (e) { window.scrollTo(0, 0); }
+      });
+    }
+    function toHash() {
+      var raw = window.location.hash ? window.location.hash.slice(1) : "";
+      var id = raw;
+      try { id = decodeURIComponent(raw); } catch (e) {}
+      var el = id ? document.getElementById(id) : null;
+      if (!el) return;
+      instant(function () {
+        try { el.scrollIntoView({ behavior: "instant", block: "start" }); }
+        catch (e) { el.scrollIntoView(); }
+      });
+    }
+    var nav = (window.performance && performance.getEntriesByType) ? performance.getEntriesByType("navigation")[0] : null;
+    var type = nav && nav.type ? nav.type : "navigate";
+    var back = (type === "back_forward");
+    var hasHash = !!window.location.hash;
+    if (back) return; /* back/forward: keep the browser's own scroll restoration */
+    if (hasHash) {
+      /* explicit #hash entry: keep that anchored section, and re-align once fonts/images settle the layout */
+      toHash();
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", toHash);
+      window.addEventListener("load", function () {
+        toHash();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(toHash);
+        window.setTimeout(toHash, 400);
+        window.setTimeout(toHash, 1200);
+      });
+      return;
+    }
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    var userActed = false;
+    function markUser() { userActed = true; }
+    window.addEventListener("wheel", markUser, { passive: true });
+    window.addEventListener("touchstart", markUser, { passive: true });
+    window.addEventListener("keydown", markUser);
+    window.addEventListener("pointerdown", markUser);
+    toTop();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", toTop);
+    window.addEventListener("pageshow", function (e) { if (!e.persisted) toTop(); });
+    window.addEventListener("load", function () {
+      toTop();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!userActed) toTop(); });
+      window.setTimeout(function () { if (!userActed) toTop(); }, 250);
+      window.setTimeout(function () {
+        if (!userActed) toTop();
+        if ("scrollRestoration" in history) history.scrollRestoration = "auto";
+      }, 700);
+    });
+  } catch (e) {}
+})();
+</script>
 <title>WITHMATE KOREA — Korea Concierge: Booking &amp; Lost Items</title>
 <meta name="description" content="Anything you need in Korea — one message and it's done. Korea Concierge Service: bookings, lost item recovery &amp; laptop shipping. 韓國旅遊代訂服務・韓國失物協尋・筆電國際寄送.">
 <meta name="theme-color" content="#0B0D10">
