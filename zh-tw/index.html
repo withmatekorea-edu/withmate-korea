@@ -3207,6 +3207,27 @@
   </div>
 </div>
 
+<!-- ============ Beyond Seoul photo lightbox ============ -->
+<div class="bg-lb" id="beyondLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="照片檢視" data-i18n-aria="beyond.gal.dialog">
+  <button class="bg-lb-btn bg-lb-close" type="button" id="bgLbClose" aria-label="關閉" data-i18n-aria="beyond.gal.close">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+  </button>
+  <button class="bg-lb-btn bg-lb-prev" type="button" id="bgLbPrev" aria-label="上一張照片" data-i18n-aria="beyond.gal.prev">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <button class="bg-lb-btn bg-lb-next" type="button" id="bgLbNext" aria-label="下一張照片" data-i18n-aria="beyond.gal.next">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
+  <figure class="bg-lb-frame">
+    <img class="bg-lb-img" id="bgLbImg" alt="" width="900" height="1200">
+    <figcaption class="bg-lb-cap">
+      <span class="bg-lb-loc" id="bgLbLoc"></span>
+      <span class="bg-lb-desc" id="bgLbDesc"></span>
+      <span class="bg-lb-count" id="bgLbCount"></span>
+    </figcaption>
+  </figure>
+</div>
+
 <script>
 (function(){
   "use strict";
@@ -3895,27 +3916,6 @@
   init();
 })();
 </script>
-
-<!-- ============ Beyond Seoul photo lightbox ============ -->
-<div class="bg-lb" id="beyondLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="照片檢視" data-i18n-aria="beyond.gal.dialog">
-  <button class="bg-lb-btn bg-lb-close" type="button" id="bgLbClose" aria-label="關閉" data-i18n-aria="beyond.gal.close">
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-  </button>
-  <button class="bg-lb-btn bg-lb-prev" type="button" id="bgLbPrev" aria-label="上一張照片" data-i18n-aria="beyond.gal.prev">
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-  </button>
-  <button class="bg-lb-btn bg-lb-next" type="button" id="bgLbNext" aria-label="下一張照片" data-i18n-aria="beyond.gal.next">
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-  </button>
-  <figure class="bg-lb-frame">
-    <img class="bg-lb-img" id="bgLbImg" alt="" width="900" height="1200">
-    <figcaption class="bg-lb-cap">
-      <span class="bg-lb-loc" id="bgLbLoc"></span>
-      <span class="bg-lb-desc" id="bgLbDesc"></span>
-      <span class="bg-lb-count" id="bgLbCount"></span>
-    </figcaption>
-  </figure>
-</div>
 
 <script>
 (function(){
