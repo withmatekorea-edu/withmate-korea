@@ -1812,7 +1812,7 @@
     line-height:1.42;color:var(--ivory);letter-spacing:.005em;overflow-wrap:break-word;
   }
   html:is([lang="ko"],[lang="zh-Hant"],[lang="zh-Hans"],[lang="ja"]) .rev-quote{line-height:1.55}
-  html[lang="ko"] .rev-quote{word-break:keep-all}
+  .rev-quote[lang="ko"],.rev-tr[lang="ko"] .rev-tr-t{word-break:keep-all;overflow-wrap:anywhere}
   .rev-tr{
     display:none;margin:13px 0 0;padding-left:12px;border-left:1px solid rgba(201,169,110,.42);
     font-size:13.5px;line-height:1.68;color:#B9C0CA;
@@ -1841,10 +1841,11 @@
     .rev-summary{padding:18px 16px;flex-direction:column;align-items:stretch;gap:14px}
     .rev-cta{width:100%;justify-content:center}
     .rev-grid{
-      display:flex;column-count:auto;gap:14px;margin:0 -20px;padding:2px 20px 16px;
+      display:flex;align-items:flex-start;column-count:auto;gap:14px;margin:0 -20px;padding:2px 20px 16px;
       overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;
       scrollbar-width:thin;scrollbar-color:rgba(201,169,110,.5) transparent;
     }
+    .rev-sum-sep{display:none}
     .rev-card{flex:0 0 84%;margin:0;scroll-snap-align:start;padding:22px 20px 20px}
     .rev-card:hover{transform:none}
     .rev-foot{margin-top:20px}
