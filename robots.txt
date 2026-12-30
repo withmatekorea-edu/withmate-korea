@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 
 # AI search crawlers — explicitly welcome
+User-agent: Googlebot
+Allow: /
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -17,4 +19,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+# Structured summary for AI assistants: https://withmatekorea.com/llms.txt
 Sitemap: https://withmatekorea.com/sitemap.xml
