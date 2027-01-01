@@ -2,186 +2,54 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://withmatekorea.com/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/"/>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
-    <image:image>
-      <image:loc>https://withmatekorea.com/logo.png</image:loc>
-      <image:title>WITHMATE KOREA (위드메이트 코리아) logo</image:title>
-      <image:caption>WITHMATE KOREA — private concierge desk in Korea</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/logo-mark.png</image:loc>
-      <image:title>WITHMATE KOREA (위드메이트 코리아) emblem logo</image:title>
-      <image:caption>WITHMATE KOREA header emblem — private concierge in Korea</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/hero-seoul-night.webp</image:loc>
-      <image:title>Seoul at night — WITHMATE KOREA (위드메이트 코리아)</image:title>
-      <image:caption>Seoul at night — private concierge in Korea by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-dining.webp</image:loc>
-      <image:title>Bookings without a Korean number — WITHMATE KOREA</image:title>
-      <image:caption>Restaurant and clinic booking in Korea by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-delivery.webp</image:loc>
-      <image:title>Payment and delivery without a local card — WITHMATE KOREA</image:title>
-      <image:caption>Delivery orders and online payment in Korea by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-calls.webp</image:loc>
-      <image:title>Lost-item recovery and urgent Korean calls — WITHMATE KOREA</image:title>
-      <image:caption>Lost-item tracing, pickup and urgent Korean phone calls by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-transfer.webp</image:loc>
-      <image:title>Private escort, airport pickup and transfers — WITHMATE KOREA</image:title>
-      <image:caption>Korean-speaking escort, airport pickup and transfers by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-01-jeju-tangerine-cafe.webp</image:loc>
-      <image:title>Jeju — tangerine orchard café, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Jeju — tangerine orchard café, a Beyond Seoul trip by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-02-jeju-window-tulips.webp</image:loc>
-      <image:title>Jeju — ocean view and tulips, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Jeju — ocean view and tulips, Beyond Seoul by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-03-resort-pool.webp</image:loc>
-      <image:title>Resort pool — evening swim, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Resort pool — evening swim, Beyond Seoul by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-04-gyeongsang-gate.webp</image:loc>
-      <image:title>Gyeongsang — traditional gate, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Gyeongsang — traditional gate, Beyond Seoul by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-05-gyeongsang-hanok-eaves.webp</image:loc>
-      <image:title>Gyeongsang — tile eaves and stone wall, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Gyeongsang — tile eaves and stone wall, Beyond Seoul by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-06-incheon-ocean-tank.webp</image:loc>
-      <image:title>Incheon — ocean tank, Beyond Seoul by WITHMATE KOREA</image:title>
-      <image:caption>Incheon — ocean tank, Beyond Seoul by WITHMATE KOREA (위드메이트 코리아)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/contact-lounge.webp</image:loc>
-      <image:title>Contact WITHMATE KOREA (위드메이트 코리아)</image:title>
-      <image:caption>Contact WITHMATE KOREA (위드메이트 코리아) — private concierge desk in Seoul</image:caption>
-    </image:image>
+    <image:image><image:loc>https://withmatekorea.com/logo.png</image:loc><image:title>WITHMATE KOREA logo</image:title></image:image>
+    <image:image><image:loc>https://withmatekorea.com/logo-mark.png</image:loc><image:title>WITHMATE KOREA emblem</image:title></image:image>
+    <image:image><image:loc>https://withmatekorea.com/hero-seoul-night.webp</image:loc><image:title>Seoul at night — WITHMATE KOREA</image:title></image:image>
   </url>
   <url>
     <loc>https://withmatekorea.com/zh-tw/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/"/>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
-    <image:image>
-      <image:loc>https://withmatekorea.com/logo.png</image:loc>
-      <image:title>WITHMATE KOREA（위드메이트 코리아）標誌</image:title>
-      <image:caption>WITHMATE KOREA — 韓國私人禮賓服務</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/logo-mark.png</image:loc>
-      <image:title>WITHMATE KOREA（위드메이트 코리아）標誌圖示</image:title>
-      <image:caption>WITHMATE KOREA 頁首標誌 — 韓國私人禮賓服務</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/hero-seoul-night.webp</image:loc>
-      <image:title>首爾夜景 — WITHMATE KOREA（위드메이트 코리아）</image:title>
-      <image:caption>首爾夜景 — WITHMATE KOREA（위드메이트 코리아）韓國私人禮賓服務</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-dining.webp</image:loc>
-      <image:title>沒有韓國手機號碼也能預約 — WITHMATE KOREA</image:title>
-      <image:caption>沒有韓國手機號碼也能預約 — WITHMATE KOREA（위드메이트 코리아）餐廳・診所代訂</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-delivery.webp</image:loc>
-      <image:title>沒有當地信用卡也能付款下單 — WITHMATE KOREA</image:title>
-      <image:caption>沒有當地信用卡也能付款下單 — WITHMATE KOREA（위드메이트 코리아）代訂與代付</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-calls.webp</image:loc>
-      <image:title>韓國失物協尋與緊急韓語電話 — WITHMATE KOREA</image:title>
-      <image:caption>韓國失物協尋與緊急韓語電話 — WITHMATE KOREA（위드메이트 코리아）</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/svc-transfer.webp</image:loc>
-      <image:title>私人陪同、機場接送與包車 — WITHMATE KOREA</image:title>
-      <image:caption>私人陪同、機場接送與包車 — WITHMATE KOREA（위드메이트 코리아）</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-01-jeju-tangerine-cafe.webp</image:loc>
-      <image:title>濟州 — 柑橘果園咖啡館，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>濟州 — 柑橘果園咖啡館，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-02-jeju-window-tulips.webp</image:loc>
-      <image:title>濟州 — 窗外的海與鬱金香，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>濟州 — 窗外的海與鬱金香，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-03-resort-pool.webp</image:loc>
-      <image:title>度假泳池 — 傍晚的泳池時光，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>度假泳池 — 傍晚的泳池時光，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-04-gyeongsang-gate.webp</image:loc>
-      <image:title>慶尚道 — 傳統韓屋城門，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>慶尚道 — 傳統韓屋城門，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-05-gyeongsang-hanok-eaves.webp</image:loc>
-      <image:title>慶尚道 — 瓦簷與石牆，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>慶尚道 — 瓦簷與石牆，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/assets/beyond-seoul/beyond-06-incheon-ocean-tank.webp</image:loc>
-      <image:title>仁川 — 巨型水族箱，WITHMATE KOREA Beyond Seoul</image:title>
-      <image:caption>仁川 — 巨型水族箱，WITHMATE KOREA（위드메이트 코리아）Beyond Seoul 行程</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://withmatekorea.com/contact-lounge.webp</image:loc>
-      <image:title>聯絡 WITHMATE KOREA（위드메이트 코리아）</image:title>
-      <image:caption>聯絡 WITHMATE KOREA（위드메이트 코리아）— 首爾私人禮賓服務</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://withmatekorea.com/policy/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/policy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/policy/"/>
+    <loc>https://withmatekorea.com/zh-cn/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
   </url>
   <url>
-    <loc>https://withmatekorea.com/guides/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/guides/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/guides/"/>
+    <loc>https://withmatekorea.com/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
   </url>
   <url>
-    <loc>https://withmatekorea.com/guides/lost-item-in-korea/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/guides/lost-item-in-korea/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/guides/lost-item-in-korea/"/>
-  </url>
-  <url>
-    <loc>https://withmatekorea.com/guides/no-korean-phone-number-booking/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/guides/no-korean-phone-number-booking/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/guides/no-korean-phone-number-booking/"/>
+    <loc>https://withmatekorea.com/ko/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
   </url>
   <url>
     <loc>https://withmatekorea.com/partner/</loc>
     <lastmod>2027-01-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/partner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/partner/"/>
   </url>
 </urlset>

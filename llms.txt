@@ -1,62 +1,33 @@
 # WITHMATE KOREA
 
-> Private Korea concierge service for travelers and residents who have no Korean phone number or local card: restaurant, clinic and NAVER bookings, on-site concierge and interpretation, lost item recovery & international shipping, urgent Korean phone calls, delivery orders, private escorts, and special international shipping of laptops & electronics from Korea.
-> Operated by Withmate Edu (위드메이트에듀) · Representative Jun Lee (이인준) · Business Registration No. 585-66-00773, a simplified-taxation business registered with the National Tax Service of the Republic of Korea · Seoul and Gyeonggi, Republic of Korea · withmate.korea@gmail.com · +82-10-4027-1038.
+> Compare. Discover. Book Korea. A multilingual platform for foreign visitors and residents in Korea: public price guides for popular Seoul services, verified arrival/visa/transport notices, and a free listing directory for Korean businesses. Operated by Withmate Edu (위드메이트에듀) · Representative Jun Lee (이인준) · Business Registration No. 585-66-00773 · withmate.korea@gmail.com.
 
-Not affiliated with withmate.kr (Korean senior hospital-escort company).
+## Languages (dedicated URLs)
+- English: https://withmatekorea.com/en/
+- 繁體中文 (Taiwan, Hong Kong, Macau): https://withmatekorea.com/zh-tw/
+- 简体中文 (Mainland China, Singapore, Malaysia): https://withmatekorea.com/zh-cn/
+- 한국어: https://withmatekorea.com/ko/
+- Root (auto-detects browser language, English fallback): https://withmatekorea.com/
 
-## Key URLs
-- Home (English, with 5-language switch): https://withmatekorea.com/
-- Traditional Chinese page: https://withmatekorea.com/zh-tw/
-- Service Policy & Guarantees (full written terms, 5 languages): https://withmatekorea.com/policy/
-- Google Maps reviews section: https://withmatekorea.com/#reviews
-- Guarantee summary (4 promises): https://withmatekorea.com/#guarantee
-- Request Desk: https://withmatekorea.com/#request
-- Google Maps listing: https://maps.google.com/?cid=16977953755000702078
+## Page structure (5 sections)
+1. Hero — slogan: EN "Compare. Discover. Book Korea." / 繁體 "比較價格，探索韓國，安心預約。" / 简体 "比较价格，探索韩国，安心预约。" / KO "외국인을 위한 한국 여행·생활 서비스 비교 및 예약 플랫폼."
+2. Price Compare — public price guides, each with a checked date (2027-01-02):
+   - Personal color analysis (色彩鑑定): 1:1 Korean session ₩49,000–154,000; English or interpreter session ₩60,000–120,000; public starting prices Seongsu ₩49,000 · Hongdae ₩60,000 · Gangnam ₩110,000.
+   - ID photos & profile shoots (證件照・寫真): ID/passport ₩33,000–65,000; profile ₩50,000–120,000; hair & makeup package ₩90,000–160,000.
+   - Hair salons (韓國美髮): cut ₩35,000–55,000 (Hongdae·Seongsu) vs ₩55,000–130,000 (Cheongdam·Gangnam); color ₩90,000–180,000 vs ₩100,000–280,000; perm ₩140,000–220,000 vs ₩270,000–490,000. Korea Consumer Agency June 2026 Seoul average cut: men ₩13,231 · women ₩24,462.
+   - No partner shops, discounts or reviews are invented; prices come from public price lists only.
+3. Korea News — rendered from https://withmatekorea.com/news.json (zh-tw, zh-cn, en, ko):
+   - 2027-01-01: e-Arrival Card maintenance extended to 2027-01-25 (KST); free paper arrival card during maintenance; valid K-ETA / SES / Korean residence card exempt.
+   - 2027-01-02: visa.go.kr moved to membership-only; how to get the Visa Grant Notice (사증발급확인서) and 3 ways to solve the download problem.
+   - 2027-01-02: Incheon & Gimpo airport transport (AREX, airport bus) and luggage storage fares, plus surcharges to check.
+4. Concierge — paid optional help only when self-service comparison/booking is not enough (LINE @197kogyx · withmate.korea@gmail.com).
+5. Partners — free listing for Korean businesses: ₩0 listing fee, ₩0 monthly, success-based fee only, 30-day pilot: https://withmatekorea.com/partner/
+
+## Legal notice
+- Marketplace notice (E-commerce Act, Art. 20): WITHMATE KOREA (Withmate Edu, Business Reg. No. 585-66-00773) is a communications-sales intermediary and not a party to any transaction. Bookings, payment, refunds and disputes are between the customer and the listed business.
+- Not offered: medical aesthetics, plastic surgery, hospitals, Korean medicine, job placement, real-estate brokerage and travel-agency sales.
+
+## Data & feeds
+- News feed (JSON, 4 languages): https://withmatekorea.com/news.json
 - Sitemap: https://withmatekorea.com/sitemap.xml
-
-## Services
-- Korea Booking Service (예약 대행 / 韓國旅遊代訂服務) — restaurants, cafés, salons, clinics, NAVER reservations and event tickets that require a Korean phone number or Korean verification
-- On-site Concierge (현장 컨시어지) — in-person escort, pickup and on-site support in Seoul and Gyeonggi
-- On-site Interpretation (통역) — Korean · Traditional Chinese · Simplified Chinese · English · Japanese; non-medical language interpretation, communication help and general guidance only
-- Lost Item in Korea (韓國失物協尋) — trace, collect, pack and international shipping
-- Special International Shipping from Korea (筆電國際寄送) — laptops with batteries, tablets, cameras and other electronics ordinary couriers refuse
-- Urgent Korean phone calls, delivery orders, errands, private escort & airport transfer
-
-## Service Policy & Guarantees (full text: https://withmatekorea.com/policy/)
-- No-show & late policy: for on-site meetings we wait up to 30 minutes past the agreed time and contact you at the 15-minute mark; if unreachable within 30 minutes the visit is a same-day no-show (agency fee non-refundable). If WITHMATE KOREA misses or delays a booking through its own error, the agency fee is refunded 100% in full.
-- Cancellation & refund: 100% refund of the agency fee when cancelling 48 hours or more before the service; 50% between 24 and 48 hours before; no refund within 24 hours, same day or no-show. Vendor cancellation or force majeure: agency fee refunded in full or rescheduled. Refunds are processed within 3–5 business days.
-- Deposit & fee transparency (디파짓): third-party deposits required by restaurants, clinics or ticket sellers are passed through at 100% actual cost with zero added margin; the vendor's receipt or booking confirmation screenshot is provided; if the vendor refunds, the amount is returned in full. Quoted agency fees only — no fee outside the written quote.
-- Privacy & data scope: collects only name, party size, preferred date and time, and contact method (plus request details); shared only with the vendor concerned; no passport original or credit card number requested in advance; deleted immediately on request after service completion.
-- Written confirmation: every request receives a written quote before any action and a written confirmation by official email (withmate.korea@gmail.com), LINE (@197kogyx) or messenger once approved.
-- Independent reviews: Google Maps 5.0 ★★★★★ (10 reviews) — https://maps.google.com/?cid=16977953755000702078
-
-## 2027 New Year Welcome (until 2027-01-31, KST)
-- New customers: the first booking (1 request) is handled with the service fee waived until January 31, 2027 — limited to the first 5 teams.
-- Actual costs such as meal bills and venue deposits are paid by the customer at cost. A written confirmation and receipt are provided.
-- After the service, guests are invited to share an honest review on any platform they prefer (Google Maps, Instagram, Threads, Xiaohongshu or a blog).
-
-## Pricing notes
-- Quote-based: scope and quote are confirmed with the client in writing before any action.
-- Signature packages: phone/booking ₩15,000 (1 request, up to 2 calls) · K-Beauty personal manager 3 hrs ₩149,000 · settlement support half-day ₩199,000 · K-POP online schedule/ticket check ₩49,000 (offline pop-up visit, proxy purchase & shipping from ₩99,000, separate quote). Year-end/New Year opening price until 2027-01-31.
-- Lost-item pickup & storage handling from ₩29,000 (shipping cost extra). Additional charges: extra time +₩40,000/hour · night (22:00–07:00) and same-day urgent +30% · transport, admission, treatment and shipping at actual cost. International shipping is quoted individually by country and weight (kg) — no fixed price.
-- Scope: hospital escort is non-medical language interpretation, communication help and general guidance only (not medical practice, foreign-patient attraction or appointment brokerage). No private paid passenger transport — vehicle use via official taxi, airport limousine or licensed ride at actual cost. Travel: itinerary curation, booking-method guidance and on-site escort interpretation; flights, accommodation and tickets are paid in the customer's own name. Where a matter requires a separate professional licence, we say so plainly and point you to the right official channel.
-
-## Guides (Traditional Chinese)
-- 韓國失物協尋完整攻略 — Lost Item in Korea guide: https://withmatekorea.com/guides/lost-item-in-korea/
-- 沒有韓國手機號碼的預約指南 — booking without a Korean phone number: https://withmatekorea.com/guides/no-korean-phone-number-booking/
-- All guides: https://withmatekorea.com/guides/
-
-## For Korean partners (파트너 입점)
-- Partner program — free multilingual listing and WITHMATE Verified review for Korean businesses serving foreign visitors (0 KRW; first 1–2 pilot customers with 0% fee): https://withmatekorea.com/partner/
-- Partner inquiries (Korean): withmate.korea@gmail.com · LINE @197kogyx
-- Note: WITHMATE KOREA is a communication intermediary (통신판매중개자), not a party to partner transactions; medical clinics (dermatology, plastic surgery, hospitals, Korean medicine) are not accepted.
-
-## Hours & languages
-- Open 24/7 (KST) · English, 繁體中文, 简体中文, 한국어, 日本語
-
-## Contact
-- Instagram: https://www.instagram.com/withmate__korea/
-- LINE: https://line.me/R/ti/p/@197kogyx
-- Email: withmate.korea@gmail.com · Tel: +82-10-4027-1038
-- Business: Withmate Edu (위드메이트에듀), Business Reg. No. 585-66-00773, South Korea
+- The one-line strip under the header shows Seoul weather (Open-Meteo) and KRW exchange rates (open.er-api.com), live in the browser; hidden if the APIs are unreachable.
