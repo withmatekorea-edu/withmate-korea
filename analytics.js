@@ -61,7 +61,11 @@
     // link click classification
     function classify(a) {
       var href = a.getAttribute('href') || '';
-      if (!href || href.charAt(0) === '#' || /^javascript:/i.test(href)) return null;
+      if (!href || /^javascript:/i.test(href)) return null;
+      if (href.charAt(0) === '#') {
+        if (site === 'korea' && p === '/partner/' && href === '#partner-form') return ['korea_inquiry_click', 'partner_cta'];
+        return null;
+      }
       var u; try { u = new URL(a.href, location.href); } catch (e) { return null; }
       var hn = u.hostname.replace(/^www\./i, ''), pn = u.pathname || '/';
       if (site === 'korean' && hn === 'withmatekorea.com') return ['korean_to_korea', pn];
@@ -88,8 +92,8 @@
     // WITHMATE KOREA request form → inquiry intent (summary prepared)
     document.addEventListener('submit', function (e) {
       var f = e.target;
-      if (site === 'korea' && f && f.id === 'requestForm') {
-        send(Object.assign({ event: 'click', path: pathOf(p), label: 'korea_inquiry_click', detail: 'form' }, base));
+      if (site === 'korea' && f && (f.id === 'requestForm' || f.id === 'partnerForm')) {
+        send(Object.assign({ event: 'click', path: pathOf(p), label: 'korea_inquiry_click', detail: f.id === 'partnerForm' ? 'partner_form' : 'form' }, base));
       }
     }, true);
   } catch (e) {}
