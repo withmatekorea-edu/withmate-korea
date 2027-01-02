@@ -49,6 +49,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/"/>
   </url>
   <url>
+    <loc>https://withmatekorea.com/compare/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-tw/compare/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-cn/compare/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/en/compare/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/ko/compare/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
+  </url>
+  <url>
     <loc>https://withmatekorea.com/partner/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
