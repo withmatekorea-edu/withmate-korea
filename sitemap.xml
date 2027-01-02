@@ -94,6 +94,96 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/compare/"/>
   </url>
   <url>
+    <loc>https://withmatekorea.com/transport/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/transport/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/transport/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/transport/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-tw/transport/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/transport/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/transport/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/transport/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-cn/transport/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/transport/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/transport/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/transport/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/en/transport/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/transport/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/transport/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/transport/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/ko/transport/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/transport/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/transport/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/transport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/transport/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/tips/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/tips/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-tw/tips/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/tips/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/zh-cn/tips/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/tips/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/en/tips/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/tips/"/>
+  </url>
+  <url>
+    <loc>https://withmatekorea.com/ko/tips/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://withmatekorea.com/zh-tw/tips/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://withmatekorea.com/zh-cn/tips/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://withmatekorea.com/en/tips/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://withmatekorea.com/ko/tips/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://withmatekorea.com/tips/"/>
+  </url>
+  <url>
     <loc>https://withmatekorea.com/partner/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>

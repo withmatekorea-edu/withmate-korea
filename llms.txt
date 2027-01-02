@@ -1,35 +1,51 @@
 # WITHMATE KOREA
 
-> Korea Info & Real Price Guide for Travelers. A multilingual (zh-Hant, zh-Hans, en, ko) portal for foreign visitors: entry alerts, shopping deals, seasonal events, honest public price comparisons, and a free Q&A. Operated by Withmate Edu (위드메이트에듀) · Representative Jun Lee (이인준) · Business Registration No. 585-66-00773 · withmate.korea@gmail.com.
+> Korea Info & Real Price Guide for Travelers. A multilingual (zh-Hant, zh-Hans, en, ko) portal for foreign visitors: entry alerts, shopping deals, seasonal events, honest public price comparisons, a transport guide and free travel tips. Operated by Withmate Edu (위드메이트에듀) · Representative Jun Lee (이인준) · Business Registration No. 585-66-00773 · withmate.korea@gmail.com.
 
 ## Languages (dedicated URLs)
-- English: https://withmatekorea.com/en/ · compare: https://withmatekorea.com/en/compare/
-- 繁體中文: https://withmatekorea.com/zh-tw/ · compare: https://withmatekorea.com/zh-tw/compare/
-- 简体中文: https://withmatekorea.com/zh-cn/ · compare: https://withmatekorea.com/zh-cn/compare/
-- 한국어: https://withmatekorea.com/ko/ · compare: https://withmatekorea.com/ko/compare/
-- Root (auto-detects browser language, English fallback): https://withmatekorea.com/ · compare: https://withmatekorea.com/compare/
+- English: https://withmatekorea.com/en/ · compare: https://withmatekorea.com/en/compare/ · transport: https://withmatekorea.com/en/transport/ · tips: https://withmatekorea.com/en/tips/
+- 繁體中文: https://withmatekorea.com/zh-tw/ · compare: /zh-tw/compare/ · transport: /zh-tw/transport/ · tips: /zh-tw/tips/
+- 简体中文: https://withmatekorea.com/zh-cn/ · compare: /zh-cn/compare/ · transport: /zh-cn/transport/ · tips: /zh-cn/tips/
+- 한국어: https://withmatekorea.com/ko/ · compare: /ko/compare/ · transport: /ko/transport/ · tips: /ko/tips/
+- Root (auto-detects browser language, English fallback): https://withmatekorea.com/ · compare: /compare/ · transport: /transport/ · tips: /tips/
 
 ## Home page structure
-1. Live strip — Seoul weather (Open-Meteo) and Today's Rate: CNY, TWD, USD against KRW (open.er-api.com). Hidden if unreachable; no fixed or made-up rates.
-2. Hero — headline "Korea Info & Real Price Guide for Travelers" (zh-Hant: 來韓國前必看的情報・真實比價站), integrated search, 4×2 quick menu.
-3. Info feed — filter tabs (All / Shopping & Deals / Trends & Events / Price Compare / Entry Alerts). Every card carries its category, update date, end date / D-day when applicable, a one-line conclusion, bullets, a details section, source and page-checked date (2027-01-02).
-   - Price compare cards: personal color, ID photos & profile shoots, hair salons → /compare/.
-   - Entry alerts (from /news.json): e-Arrival Card maintenance to 2027-01-25; visa.go.kr Visa Grant Notice issue; Incheon/Gimpo airport transport & luggage fares.
-   - Shopping & deals: Korea tax refund (VAT) rules; Beauty Play free K-beauty experience + AI personal color (Myeongdong · Hongdae); Studio People 2027 Welcome Event (to 2027-01-31).
+1. Live strip — Seoul weather (Open-Meteo) and Today's Rate: CNY, TWD, USD against KRW (open.er-api.com), with the time the rate was fetched. Hidden if unreachable; no fixed or made-up rates.
+2. Hero — headline, integrated search, 4×3 quick menu (personal color, ID photos, hair salons, nails & brows, waxing & skin care, eSIM, transport, entry, shopping, pop-ups, airport & luggage, Q&A).
+3. Info feed — filter tabs (All / Shopping & Deals / Trends & Events / Price Compare / Entry Alerts). Every card carries its category, update date, an updated-at time badge (e.g. 更新於 01-02 12:10), end date / D-day when applicable, a one-line conclusion, bullets, details, source and page-checked date (2027-01-02). News items are rendered from /news.json sorted by updatedAt (newest first).
+   - Price compare cards (→ /compare/): personal color, ID photos & profile shoots, hair salons, nails & brows, waxing & skincare, eSIM & telecom.
+   - Transport card (→ /transport/): taxis by city, subway & bus fares, T-money, passes, first/last trains.
+   - Entry alerts (from /news.json): e-Arrival Card maintenance to 2027-01-25; visa.go.kr Visa Grant Notice issue; Incheon/Gimpo airport transport & luggage fares; 2027 Korea Grand Sale (to 2027-02-13); Jeju taxi fare review (not decided); Seoul Philharmonic New Year Concert (2027-01-09).
+   - Shopping & deals: Korea tax refund (VAT) rules; Beauty Play free K-beauty experience; Studio People 2027 Welcome Event (to 2027-01-31).
    - Trends & events: 2026 Seoul Winter Festival — Seoul Light Gwanghwamun & Gwanghwamun Market (to 2027-01-10); Seoul Lantern Festival & Seoul Light DDP (to 2027-01-31); Seoul Plaza Ice Rink ₩1,000 (to 2027-02-09).
-4. Korea Alert Email signup — free, no spam; stored in a Google Form (withmate.korea@gmail.com).
-5. Q&A — OFFICIAL FAQ (3, with public sources) + questions board (published after checking; empty until real questions arrive) + guest ask form stored in a Google Form.
-6. Premium Concierge (paid, optional) with Google Maps rating 5.0 · 10 reviews: https://maps.google.com/?cid=16977953755000702078
-7. Partners — free listing for Korean businesses: https://withmatekorea.com/partner/
+4. Korea Alert Email signup — free, no spam; stored in a Google Form.
+5. Q&A — OFFICIAL FAQ (3, with public sources) + questions board + guest ask form.
+6. Premium Concierge (paid, optional) with Google Maps rating 5.0 · 10 reviews.
+7. Partners — free listing for Korean businesses: https://withmatekorea.com/partner/ · Concierge page: /en/concierge/ (preview)
 
 ## Compare detail page (/compare/)
-- Personal color: five studios with published prices (₩60,000–154,000), language support, booking/payment notes and source dates. Korean 1:1 ₩49,000–154,000 vs English/interpreter ₩60,000–120,000 — explained by area and studio tier.
-- ID photos & profile shoots: five studios (₩33,000–120,000) with add-ons (originals, extra selects, hair & makeup) and an interactive surcharge calculator.
-- Hair salons: five salons (Seongsu/Hongdae vs Cheongdam/Gangnam) with cut/colour/perm prices, length and director surcharges and an interactive surcharge calculator.
+- Personal color: five studios with published prices (₩60,000–154,000), language support, booking notes and source dates.
+- ID photos & profile shoots: five studios (₩33,000–120,000) with add-ons and a surcharge calculator.
+- Hair salons: five salons (Seongsu/Hongdae vs Cheongdam/Gangnam) with cut/colour/perm prices and a surcharge calculator.
+- Nails & brows: six shops with published gel (₩29,000–70,000), monthly art, extension, brow wax (₩28,000–35,000) and lash lift prices.
+- Waxing & skincare: published salon menus and medians across 182 shops (brow ₩22,000, underarm ₩20,000, Brazilian ₩60,000, full legs ₩85,000); non-medical esthetic salons only.
+- eSIM & telecom: KT · SK Telecom · LG U+ visitor eSIM (5 days ₩27,500 · 7 days ₩35,000 · 10 days ₩38,500), Airalo, eSiM Bank lowest, KT pocket Wi-Fi, Discover Seoul Pass.
 - Currency toggle KRW / TWD / CNY uses the live exchange rate; if the rate API fails only KRW is shown.
 
+## Transport guide (/transport/)
+1. Taxi fares by city — Seoul ₩4,800 (1.6 km, night 22–04 +20–40%), Busan ₩4,800 (2 km, 23–04 +20–30%), Jeju ₩4,300 (2 km, 23–04 +20%), Incheon ₩4,800 (1.6 km).
+2. Airport taxis to the city — Incheon → Seoul Station/Myeongdong about ₩65,000–75,000 daytime (+ tolls); Gimpo, Gimhae, Jeju official estimates.
+3. Subway & bus fares — Seoul subway ₩1,550, bus ₩1,500; Busan metro ₩1,600, bus ₩1,550; Jeju bus ₩1,150 (no cash).
+4. T-money — where to buy, cash top-up (₩1,000–₩90,000), tap in/out, transfers within 30 min (60 min 21:00–07:00), refund rules (₩500 fee).
+5. Passes — Climate Card short pass ₩5,000 / 2d ₩8,000 / 3d ₩10,000 / 5d ₩15,000 / 7d ₩20,000; Discover Seoul Pass ₩49,000–130,000; LG U+ TOUR PASS ₩39,000 (3d) / ₩55,000 (5d).
+6. AREX & airport buses — Express ₩13,000, all-stop ₩4,750–5,350, airport bus ₩17,000, late-night N6000 · N6002 ₩17,000, N6701 · N6703 ₩18,000.
+7. Subway operating hours — first and last trains for lines 1–9 and the Airport Railroad on weekdays, Saturdays and Sundays/holidays (Seoul Metro timetable dated 2026-09-01).
+
+## Travel tips (/tips/)
+- Three 10-tip guides (transport; shopping & tax refunds; beauty bookings) and a reserved slot for entry & visas.
+
 ## Data & feeds
-- News feed (4 languages): https://withmatekorea.com/news.json
+- News feed (4 languages, with updatedAt and endDate): https://withmatekorea.com/news.json
 - Q&A published list: https://withmatekorea.com/qna.json
 - Sitemap: https://withmatekorea.com/sitemap.xml
 

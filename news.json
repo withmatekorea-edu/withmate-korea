@@ -2,65 +2,247 @@
   "updated": "2027-01-02",
   "items": [
     {
-      "id": "earrival-card-extension-2027-01-25",
-      "date": "2027-01-01",
-      "pin": 1,
-      "endDate": "2027-01-25",
-      "url": "https://www.e-arrivalcard.go.kr/",
-      "sourceDate": "2027-01-01",
-      "keywords": "e-arrival card arrival card paper card immigration 입국카드 入境卡 入境卡 keta",
+      "id": "korea-grand-sale-2027",
+      "date": "2027-01-02",
+      "updatedAt": "2027-01-02T12:10:00+09:00",
+      "endDate": "2027-02-13",
+      "url": "https://www.koreagrandsale.co.kr/",
+      "sourceDate": "2026-12-23",
+      "keywords": "korea grand sale 2027 shopping discount flight hotel 쇼핑 할인 折扣 优惠",
       "tag": {
-        "zh-tw": "入境",
-        "zh-cn": "入境",
-        "en": "Arrival",
-        "ko": "입국"
+        "zh-tw": "購物",
+        "zh-cn": "购物",
+        "en": "Shopping",
+        "ko": "쇼핑"
       },
       "title": {
-        "zh-tw": "韓國電子入境卡維護延長至 2027-01-25 — 期間請填免費紙本入境卡",
-        "zh-cn": "韩国电子入境卡维护延长至 2027-01-25 — 期间请填免费纸质入境卡",
-        "en": "Korea e-Arrival Card maintenance extended to Jan 25, 2027 — use the free paper card",
-        "ko": "한국 전자입국카드(e-Arrival Card) 시스템 점검 2027-01-25까지 연장 — 기간 중 무료 종이 입국카드 작성"
+        "zh-tw": "2027 韓國購物季開跑（12/23–2/13）— 航空・住宿・購物折扣一次看",
+        "zh-cn": "2027 韩国购物季开跑（12/23–2/13）— 航空·住宿·购物折扣一次看",
+        "en": "2027 Korea Grand Sale is on (Dec 23 – Feb 13) — flight, hotel and shopping deals",
+        "ko": "2027 코리아그랜드세일 개막(12/23~2/13) — 항공·숙박·쇼핑 할인"
       },
       "conclusion": {
-        "zh-tw": "1/25 前電子入境卡停用 → 改填免費紙本入境卡",
-        "zh-cn": "1/25 前电子入境卡停用 → 改填免费纸质入境卡",
-        "en": "e-Arrival Card paused until 1/25 → use the free paper card",
-        "ko": "1/25까지 전자입국카드 중단 → 무료 종이 입국카드 작성"
+        "zh-tw": "12/23~2/13 韓國購物季 → 航空最多 97%・住宿 34% 折扣",
+        "zh-cn": "12/23~2/13 韩国购物季 → 航空最多 97%·住宿 34% 折扣",
+        "en": "Dec 23 – Feb 13 Korea Grand Sale → flights up to 97% off, hotels up to 34%",
+        "ko": "12/23~2/13 코리아그랜드세일 → 항공 최대 97%·숙박 최대 34% 할인"
       },
       "bullets": {
         "zh-tw": [
-          "維護延長至 2027-01-25（韓國時間）— 維護期間電子版無法提交",
-          "機上或入境審查前領取免費紙本卡；先截圖第一晚住宿的英文名稱・地址・電話",
-          "持有效 K-ETA、SES 自動通關或韓國居留證者免填"
+          "期間：2027-02-13（六）止，共 53 天，全國",
+          "歡迎中心：首爾明洞 눈스퀘어 1 樓，每日 11:00–20:00（至 2/13）",
+          "航空・住宿・購物・體驗・餐飲等外國旅客限定優惠"
         ],
         "zh-cn": [
-          "维护延长至 2027-01-25（韩国时间）— 维护期间电子版无法提交",
-          "机上或入境审查前领取免费纸质卡；先截图第一晚住宿的英文名称·地址·电话",
-          "持有效 K-ETA、SES 自动通关或韩国居留证者免填"
+          "期间：2027-02-13（六）止，共 53 天，全国",
+          "欢迎中心：首尔明洞 눈스퀘어 1 楼，每日 11:00–20:00（至 2/13）",
+          "航空·住宿·购物·体验·餐饮等外国旅客限定优惠"
         ],
         "en": [
-          "Maintenance now runs to Jan 25, 2027 (KST) — the e-form cannot be submitted",
-          "Pick up a free paper card on board or at the airport; screenshot your first hotel's English name, address and phone",
-          "Valid K-ETA, registered SES automated immigration or a Korean residence card = not needed"
+          "Runs to Feb 13, 2027 (Sat) — 53 days, nationwide",
+          "Welcome Centre: Myeongdong Noon Square 1F, Seoul, daily 11:00–20:00 (to Feb 13)",
+          "Flight, hotel, shopping, experience and dining deals for foreign visitors"
         ],
         "ko": [
-          "시스템 점검 2027-01-25(한국시간)까지 연장 — 기간 중 전자 양식 제출 불가",
-          "기내·공항에서 무료 종이 카드 작성. 첫 숙소 영문 이름·주소·전화 미리 캡처",
-          "유효 K-ETA·SES 자동출입국·외국인등록증 소지자는 면제"
+          "기간: 2027-02-13(토)까지 53일간, 전국",
+          "웰컴센터: 서울 명동 눈스퀘어 1층, 매일 11:00~20:00(2/13까지)",
+          "항공·숙박·쇼핑·체험·식음 등 외국인 관광객 대상 혜택"
         ]
       },
       "summary": {
-        "zh-tw": "原定 1/6 恢復，官方公告再延 19 天至 1/25（韓國時間）。維護期間電子版無法填寫，請在機上或入境審查前領取免費紙本卡。持有效 K-ETA、已完成 SES 自動通關或持韓國居留證者免填；台灣・香港・澳門的 K-ETA 免申請延長至 2027-12-31，但「免申請」不等於持有有效 K-ETA，維護期間仍要填紙本卡。出發前先截圖第一晚住宿的英文名稱、地址與電話，並帶一支原子筆。",
-        "zh-cn": "原定 1/6 恢复，官方公告再延 19 天至 1/25（韩国时间）。维护期间电子版无法填写，请在机上或入境审查前领取免费纸质卡。持有效 K-ETA、已完成 SES 自动通关或持韩国居留证者免填；台湾·香港·澳门的 K-ETA 免申请延长至 2027-12-31，但「免申请」不等于持有有效 K-ETA，维护期间仍要填纸质卡。出发前先截图第一晚住宿的英文名称、地址与电话，并带一支笔。",
-        "en": "Originally due back on Jan 6, the portal is now closed until Jan 25 (KST). While it is down the electronic form cannot be submitted — pick up a free paper arrival card on board or at the airport before immigration. Travellers with a valid K-ETA, registered SES automated immigration or a Korean residence card do not need one. Taiwan, Hong Kong and Macau K-ETA waivers run to Dec 31, 2027, but a waiver is not the same as holding a valid K-ETA — during maintenance you still fill in the paper card. Screenshot your first hotel's English name, address and phone before you fly, and bring a pen.",
-        "ko": "원래 1월 6일 재개 예정이던 전자입국카드 시스템이 1월 25일(한국시간)까지 19일 더 연장됐습니다. 점검 기간에는 전자 양식을 제출할 수 없어 기내 또는 공항 입국심사 전에 받는 무료 종이 입국카드를 작성해야 합니다. 유효한 K-ETA, SES 자동출입국심사 등록자, 외국인등록증 소지자는 면제입니다. 대만·홍콩·마카오 K-ETA 한시 면제는 2027-12-31까지지만 '면제'는 '유효 K-ETA 보유'가 아니므로 점검 기간에는 종이 카드가 필요합니다. 출발 전 첫 숙소의 영문 이름·주소·전화번호를 캡처하고 볼펜을 챙기세요."
+        "zh-tw": "2027 韓國購物季（Korea Grand Sale）於 2026-12-23 開幕，一路到 2027-02-13，共 53 天。由文化體育觀光部主辦、韓國訪問年委員會主管，全國航空、住宿、購物、體驗、餐飲等參與業者提供外國旅客優惠；文體部宣傳資料以「機票最高 97% 折扣、住宿最高 34% 折扣」為題（依參與商品而異）。首爾明洞「눈스퀘어」1 樓設歡迎中心，至 2/13 每日 11:00–20:00，可現場取得活動與購物資訊。付款前請在官方網站確認參與店家與折扣條件。",
+        "zh-cn": "2027 韩国购物季（Korea Grand Sale）于 2026-12-23 开幕，持续至 2027-02-13，共 53 天。由文化体育观光部主办、韩国访问年委员会主管，全国航空、住宿、购物、体验、餐饮等参与业者面向外国旅客提供优惠；文体部宣传资料以“机票最高 97% 折扣、住宿最高 34% 折扣”为题（视参与商品而定）。首尔明洞“눈스퀘어”1 楼设有欢迎中心，至 2/13 每日 11:00–20:00。付款前请在官网确认参与店家与优惠条件。",
+        "en": "The 2027 Korea Grand Sale opened on Dec 23, 2026 and runs 53 days to Feb 13, 2027 across the country. It is organised by the Ministry of Culture, Sports and Tourism and hosted by the Visit Korea Committee; airlines, hotels, shops, experiences and restaurants taking part offer discounts to foreign visitors. The ministry's announcement headlines up to 97% off flights and up to 34% off accommodation on participating offers. A Welcome Centre on the 1st floor of Noon Square, Myeongdong, Seoul is open daily 11:00–20:00 until Feb 13. Check the official site for participating shops and conditions before paying.",
+        "ko": "2027 코리아그랜드세일이 2026년 12월 23일 개막해 2027년 2월 13일까지 53일간 전국에서 열립니다. 문화체육관광부가 주최하고 한국방문의해위원회가 주관하며, 항공·숙박·쇼핑·체험·식음 분야 참여 업체가 외국인 관광객에게 할인과 혜택을 제공합니다. 문체부 보도자료는 참여 상품 기준 항공권 최대 97%, 숙박 최대 34% 할인을 내세웁니다. 서울 명동 눈스퀘어 1층 웰컴센터는 2월 13일까지 매일 11:00~20:00 열립니다. 결제 전 공식 홈페이지에서 참여 매장과 조건을 확인하세요."
       },
       "source": {
-        "zh-tw": "e-Arrival Card 官方公告（2027-01-01 確認）",
-        "zh-cn": "e-Arrival Card 官方公告（2027-01-01 确认）",
-        "en": "e-Arrival Card official notice (checked Jan 1, 2027)",
-        "ko": "e-Arrival Card 공식 공지(2027-01-01 확인)"
+        "zh-tw": "文化體育觀光部 新聞稿（2026-12-23）・韓國訪問年委員會 官方公告",
+        "zh-cn": "文化体育观光部 新闻稿（2026-12-23）·韩国访问年委员会 官方公告",
+        "en": "Ministry of Culture, Sports and Tourism release (Dec 23, 2026) · Visit Korea Committee",
+        "ko": "문화체육관광부 보도자료(2026-12-23)·한국방문의해위원회 공식 안내"
       }
+    },
+    {
+      "id": "jeju-taxi-fare-review-2026-12",
+      "date": "2027-01-02",
+      "updatedAt": "2027-01-02T12:08:00+09:00",
+      "url": "https://www.joongang.co.kr/article/25491695",
+      "sourceDate": "2026-12-29",
+      "keywords": "jeju taxi fare increase night surcharge airport luggage 택시 요금 인상 济州 计程车 涨价",
+      "tag": {
+        "zh-tw": "交通",
+        "zh-cn": "交通",
+        "en": "Transport",
+        "ko": "교통"
+      },
+      "title": {
+        "zh-tw": "濟州計程車擬漲價：起跳 4,300→最高 5,300 韓元（尚未定案）",
+        "zh-cn": "济州出租车拟涨价：起步 4,300→最高 5,300 韩元（尚未定案）",
+        "en": "Jeju taxi fares may rise: base fare ₩4,300 → up to ₩5,300 (not decided yet)",
+        "ko": "제주 택시요금 인상안 검토 — 기본요금 ₩4,300 → 최대 ₩5,300(미확정)"
+      },
+      "conclusion": {
+        "zh-tw": "濟州道提出調整方案 → 仍須公聽會・物價對策委員會審議",
+        "zh-cn": "济州道提出调整方案 → 仍须听证会·物价对策委员会审议",
+        "en": "Jeju has a draft proposal only → hearing and price committee review still required",
+        "ko": "제주도 용역 제안 단계 → 공청회·물가대책위원회 심의를 거쳐야 확정"
+      },
+      "bullets": {
+        "zh-tw": [
+          "提案：中型計程車起跳 4,300→4,800~5,300 韓元（距離費調整或只調起跳）",
+          "另提：深夜加價提前至 22:00、機場加價 20% 或 +₩2,200、行李每件 +₩2,000",
+          "濟州道表示「尚未決定是否調漲」— 目前仍依 2024-07-01 費率收費"
+        ],
+        "zh-cn": [
+          "提案：中型出租车起步 4,300→4,800~5,300 韩元（距离费调整或只调起步）",
+          "另提：深夜加价提前至 22:00、机场加价 20% 或 +₩2,200、行李每件 +₩2,000",
+          "济州道表示“尚未决定是否涨价”— 目前仍按 2024-07-01 费率收费"
+        ],
+        "en": [
+          "Proposal: medium taxi base fare ₩4,300 → ₩4,800–5,300 (distance rate kept or also raised)",
+          "Also floated: night surcharge from 22:00, airport surcharge 20% or +₩2,200, luggage +₩2,000 per bag",
+          "Jeju has not decided — fares in force are still those from Jul 1, 2024"
+        ],
+        "ko": [
+          "제안: 중형 기본요금 ₩4,300 → ₩4,800~5,300(거리요금 유지 또는 기본거리 1.6km 축소안 포함)",
+          "함께 제시: 심야할증 22시부터로 확대, 공항 20% 할증 또는 ₩2,200 정액, 수하물 1개당 ₩2,000",
+          "제주도 '인상·신규 할증 미확정' — 현재는 2024-07-01 시행 요금 적용"
+        ]
+      },
+      "summary": {
+        "zh-tw": "《제주도 2026 택시운송원가 산정 및 요금체계 조정 검토 용역》最終報告（2026-12-29 公開）提出：中型計程車起跳 4,300 韓元調到 4,800~5,300 韓元、深夜加價從 23:00 提前到 22:00、機場上車加收 20% 或定額 ₩2,200、第 4 位乘客起每人 +₩1,000、大型行李每件 +₩2,000 等方案。濟州道強調目前「尚未決定是否調漲」，就算要漲也須經過公聽會與物價對策委員會審議，因此現在仍適用 2024-07-01 起的基本費率（2km ₩4,300、126m ₩100、23:00–04:00 +20%）。看到計程車漲價的新聞不必急著改預算，搭車前照錶上的金額為準。",
+        "zh-cn": "《济州道 2026 出租车运输成本与费率调整研究》最终报告（2026-12-29 公开）提出：中型出租车起步 4,300 韩元调到 4,800~5,300 韩元、深夜加价从 23:00 提前到 22:00、机场上车加收 20% 或定额 ₩2,200、第 4 位乘客起每人 +₩1,000、大件行李每件 +₩2,000 等方案。济州道强调目前“尚未决定是否涨价”，即使要涨也须经过听证会与物价对策委员会审议，因此现在仍适用 2024-07-01 起的费率（2km ₩4,300、126m ₩100、23:00–04:00 +20%）。看到出租车涨价的消息不必急着改预算，上车前以计价器金额为准。",
+        "en": "A Jeju provincial study on taxi costs and fare structure, published Dec 29, 2026, proposes raising the medium taxi base fare from ₩4,300 to ₩4,800–5,300, starting the night surcharge at 22:00 instead of 23:00, adding an airport surcharge of 20% or a flat ₩2,200 (and ₩2,000 per large bag, ₩1,000 per extra passenger beyond three). Jeju says nothing has been decided and any rise must pass a public hearing and the price committee, so the fares in force today are still those from Jul 1, 2024: ₩4,300 for the first 2 km, ₩100 per 126 m, 20% night surcharge 23:00–04:00, and a higher long-distance rate beyond 20 km. Budget on the meter, not on the proposal.",
+        "ko": "제주도가 2026년 12월 29일 공개한 「2026년 택시운송원가 산정 및 요금체계 조정 검토 용역」 최종보고서는 중형택시 기본요금을 ₩4,300에서 ₩4,800~5,300으로 올리는 안을 제시했습니다. 심야할증 시작을 23시에서 22시로 앞당기고, 공항 승차 시 20% 할증 또는 ₩2,200 정액, 3명 초과 인원 1명당 ₩1,000, 큰 짐 1개당 ₩2,000을 추가하는 방안도 담겼습니다. 제주도는 '인상·신규 할증 미확정'이라며 공청회와 물가대책위원회 심의가 남아 있다고 밝혔습니다. 현재 요금은 2024년 7월 1일 시행분 그대로(2km ₩4,300, 126m당 ₩100, 20km 초과 장거리 126m당 ₩120, 23:00~04:00 +20%)이므로, 탑승 전 미터기 기준으로 계산하세요."
+      },
+      "source": {
+        "zh-tw": "濟州道 計程車運送成本勞務最終報告（2026-12-29 公開）・中央日報 報道",
+        "zh-cn": "济州道 出租车运输成本研究最终报告（2026-12-29 公开）·中央日报 报道",
+        "en": "Jeju Province taxi fare study (released Dec 29, 2026) · JoongAng Ilbo report",
+        "ko": "제주도 택시운송원가 용역 최종보고서(2026-12-29 공개)·중앙일보 보도"
+      }
+    },
+    {
+      "id": "seoul-phil-new-year-concert-2027-01-09",
+      "date": "2027-01-02",
+      "updatedAt": "2027-01-02T12:06:00+09:00",
+      "endDate": "2027-01-09",
+      "url": "https://www.seoulphil.or.kr/",
+      "sourceDate": "2026-12-31",
+      "keywords": "seoul philharmonic new year concert lotte concert hall 서울시향 신년음악회 首尔市立交响乐团 新年音乐会",
+      "tag": {
+        "zh-tw": "活動",
+        "zh-cn": "活动",
+        "en": "Event",
+        "ko": "행사"
+      },
+      "title": {
+        "zh-tw": "2027 首爾市立交響樂團新年音樂會 — 1/9（六）19:30 樂天音樂廳",
+        "zh-cn": "2027 首尔市立交响乐团新年音乐会 — 1/9（六）19:30 乐天音乐厅",
+        "en": "Seoul Philharmonic New Year Concert 2027 — Jan 9 (Sat) 19:30, Lotte Concert Hall",
+        "ko": "2027 서울시향 신년 음악회 — 1/9(토) 19:30 롯데콘서트홀"
+      },
+      "conclusion": {
+        "zh-tw": "1/9（六）一晚限定 → 指揮 얍 판 츠베덴・小提琴 히마리",
+        "zh-cn": "1/9（六）一晚限定 → 指挥 얍 판 츠베덴·小提琴 히마리",
+        "en": "One night only, Jan 9 → conductor Jaap van Zweden, violinist Himari",
+        "ko": "1/9(토) 단 하루 → 지휘 얍 판 츠베덴·바이올린 히마리"
+      },
+      "bullets": {
+        "zh-tw": [
+          "時間：2027-01-09（六）19:30–20:50",
+          "地點：樂天音樂廳（롯데콘서트홀）",
+          "音樂總監 얍 판 츠베덴 指揮，15 歲小提琴家 히마리 同台"
+        ],
+        "zh-cn": [
+          "时间：2027-01-09（六）19:30–20:50",
+          "地点：乐天音乐厅（롯데콘서트홀）",
+          "音乐总监 얍 판 츠베덴 指挥，15 岁小提琴家 히마리 同台"
+        ],
+        "en": [
+          "When: Jan 9, 2027 (Sat) 19:30–20:50",
+          "Where: Lotte Concert Hall",
+          "Music director Jaap van Zweden conducts; 15-year-old violinist Himari joins"
+        ],
+        "ko": [
+          "일시: 2027-01-09(토) 19:30~20:50",
+          "장소: 롯데콘서트홀",
+          "음악감독 얍 판 츠베덴 지휘, 15세 바이올리니스트 히마리 협연"
+        ]
+      },
+      "summary": {
+        "zh-tw": "首爾市立交響樂團（서울시향）2027 年新年音樂會將於 1 月 9 日（六）19:30–20:50 在樂天音樂廳舉行，由音樂總監 얍 판 츠베덴 指揮，與 15 歲小提琴家 히마리 同台，是首爾市公布的 2027 年 1 月主要市民行事之一。票務與節目細節請見首爾市立交響樂團官網。",
+        "zh-cn": "首尔市立交响乐团（서울시향）2027 年新年音乐会将于 1 月 9 日（六）19:30–20:50 在乐天音乐厅举行，由音乐总监 얍 판 츠베덴 指挥，与 15 岁小提琴家 히마리 同台，是首尔市公布的 2027 年 1 月主要市民活动之一。票务与节目细节请见首尔市立交响乐团官网。",
+        "en": "The Seoul Philharmonic Orchestra's 2027 New Year Concert takes place on Saturday, Jan 9, 19:30–20:50 at Lotte Concert Hall, with music director Jaap van Zweden conducting and 15-year-old violinist Himari as soloist. It is one of the events in the Seoul Metropolitan Government's January 2027 public calendar. See the orchestra's website for tickets and programme.",
+        "ko": "서울시립교향악단(서울시향)의 2027 신년 음악회가 1월 9일(토) 19:30~20:50 롯데콘서트홀에서 열립니다. 음악감독 얍 판 츠베덴이 지휘하고 15세 바이올리니스트 히마리가 협연합니다. 서울시가 발표한 '2027년 1월 주요 시민안내사항 및 행사계획'에 포함된 공연입니다. 예매와 프로그램은 서울시립교향악단 홈페이지에서 확인하세요."
+      },
+      "source": {
+        "zh-tw": "首爾市《2027 年 1 月主要市民指南與活動計畫》（2026-12-31 修改）",
+        "zh-cn": "首尔市《2027 年 1 月主要市民指南与活动计划》（2026-12-31 修改）",
+        "en": "Seoul Metropolitan Government, January 2027 public calendar (updated Dec 31, 2026)",
+        "ko": "서울시 「2027년 1월 주요 시민안내사항 및 행사계획」(2026-12-31 수정)"
+      }
+    },
+    {
+      "id": "airport-transport-luggage-2027",
+      "date": "2027-01-02",
+      "pin": 3,
+      "url": "https://www.arex.or.kr/",
+      "sourceDate": "2026-12",
+      "keywords": "airport arex bus luggage storage t-money climate card 공항 짐보관 机场 行李 寄放 寄物",
+      "tag": {
+        "zh-tw": "交通",
+        "zh-cn": "交通",
+        "en": "Transport",
+        "ko": "교통"
+      },
+      "title": {
+        "zh-tw": "仁川・金浦機場交通與行李寄放：費用與加價注意事項",
+        "zh-cn": "仁川·金浦机场交通与行李寄存：费用与附加费注意事项",
+        "en": "Incheon & Gimpo airports: transport and luggage storage fares, plus the surcharges to check",
+        "ko": "인천·김포공항 교통·짐 보관 요금과 추가금 체크포인트"
+      },
+      "conclusion": {
+        "zh-tw": "機場交通・行李寄放費用一次看 + 加價注意",
+        "zh-cn": "机场交通·行李寄存费用一次看 + 附加费注意",
+        "en": "Airport transport & luggage fares at a glance + surcharges",
+        "ko": "공항 교통·짐 보관 요금 한눈에 + 추가금 주의"
+      },
+      "bullets": {
+        "zh-tw": [
+          "AREX 直達 ₩13,000（不能用 T-money）・普通列車 ₩4,750–5,350・機場巴士 ₩16,000–18,000",
+          "氣候同行卡不能從機場站出發、也不能搭機場巴士；一次性卡 +₩100",
+          "行李寄放：仁川 T1 짐캐리・T2 한진택배 24 小時 ₩5,000–10,000・捷運 또타라커 4 小時 ₩2,200–4,400"
+        ],
+        "zh-cn": [
+          "AREX 直达 ₩13,000（不能用 T-money）·普通列车 ₩4,750–5,350·机场大巴 ₩16,000–18,000",
+          "气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +₩100",
+          "行李寄存：仁川 T1 짐캐리·T2 한진택배 24 小时 ₩5,000–10,000·地铁 또타라커 4 小时 ₩2,200–4,400"
+        ],
+        "en": [
+          "AREX Express ₩13,000 (no T-money) · all-stop ₩4,750–5,350 · airport bus ₩16,000–18,000",
+          "The Climate Card cannot start at the airport or be used on airport buses; a one-time card costs +₩100",
+          "Luggage: Incheon T1 짐캐리 / T2 한진택배 24h ₩5,000–10,000; Metro 또타라커 4h ₩2,200–4,400"
+        ],
+        "ko": [
+          "AREX 직통 ₩13,000(T-money 불가) · 일반열차 ₩4,750–5,350 · 공항버스 ₩16,000–18,000",
+          "기후동행카드는 공항역 출발·공항버스 사용 불가, 1회용 카드 +₩100",
+          "짐 보관: 인천 T1 짐캐리·T2 한진택배 24시간 ₩5,000–10,000 · 지하철 또타라커 4시간 ₩2,200–4,400"
+        ]
+      },
+      "summary": {
+        "zh-tw": "AREX 直達列車 ₩13,000（T1 43 分・T2 51 分，不能用 T-money）；普通列車 T1 ₩4,750・T2 ₩5,350（弘大・孔德 ₩4,650，一次性交通卡 +₩100）；機場巴士一般 ₩17,000・KAL ₩18,000・經金浦機場 6003・6014 ₩16,000，深夜有 N6000・N6002・N6701・N6703。加價注意：氣候同行卡不能從機場站出發，也不能搭機場巴士；沒帶 T-money 買一次性卡多 ₩100（押金 ₩500 可退）。行李寄放：仁川 T1「짐캐리」24 小時 ₩5,000–10,000（依最長邊）・T2「한진택배」24 小時 ₩5,000–10,000（T1 沒有 한진택배，兩邊不能互領）・首爾捷運「또타라커」平日 4 小時 ₩2,200–4,400，超時每小時加收。",
+        "zh-cn": "AREX 直达列车 ₩13,000（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 ₩4,750·T2 ₩5,350（弘大·孔德 ₩4,650，一次性交通卡 +₩100）；机场大巴一般 ₩17,000·KAL ₩18,000·经金浦机场 6003·6014 ₩16,000，深夜有 N6000·N6002·N6701·N6703。附加费注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 ₩100（押金 ₩500 可退）。行李寄存：仁川 T1「짐캐리」24 小时 ₩5,000–10,000（按最长边）·T2「한진택배」24 小时 ₩5,000–10,000（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 ₩2,200–4,400，超时每小时加收。",
+        "en": "AREX Express ₩13,000 (T1 43 min, T2 51 min; T-money not accepted); All-stop T1 ₩4,750 / T2 ₩5,350 (Hongdae · Gongdeok ₩4,650; one-time card +₩100); airport bus ₩17,000, KAL ₩18,000, via Gimpo 6003 · 6014 ₩16,000, late-night N6000 · N6002 · N6701 · N6703. Surcharges to know: the Climate Card cannot start at the airport or be used on airport buses; without a T-money card a single-use ticket costs ₩100 more (₩500 deposit refundable). Luggage storage: Incheon T1 '짐캐리' 24h ₩5,000–10,000 (by longest side); T2 '한진택배' 24h ₩5,000–10,000 (not at T1, and the two cannot collect for each other); Seoul Metro '또타라커' weekdays 4h ₩2,200–4,400, then hourly charges apply.",
+        "ko": "AREX 직통열차 ₩13,000(T1 43분·T2 51분, T-money 사용 불가), 일반열차 T1 ₩4,750·T2 ₩5,350(홍대·공덕 ₩4,650, 1회용 교통카드 +₩100), 공항버스 일반 ₩17,000·KAL ₩18,000·김포공항 경유 6003·6014 ₩16,000, 심야 N6000·N6002·N6701·N6703. 추가금 주의: 기후동행카드는 공항역 출발과 공항버스에서 쓸 수 없고, T-money가 없으면 1회용 카드에 ₩100가 더 붙습니다(보증금 ₩500 환급). 짐 보관: 인천 T1 짐캐리 24시간 ₩5,000–10,000(가장 긴 변 기준), T2 한진택배 24시간 ₩5,000–10,000(T1에는 한진택배가 없고, 두 곳은 서로 찾을 수 없음), 서울 지하철 또타라커 평일 4시간 ₩2,200–4,400, 초과 시 시간당 추가."
+      },
+      "source": {
+        "zh-tw": "AREX・인천국제공항・서울교통공사 官方公告（2026.12 確認）",
+        "zh-cn": "AREX·인천국제공항·서울교통공사 官方公告（2026.12 确认）",
+        "en": "AREX · Incheon Airport · Seoul Metro official notices (checked Dec 2026)",
+        "ko": "AREX·인천국제공항·서울교통공사 공식 안내(2026.12 확인)"
+      },
+      "updatedAt": "2027-01-02T12:00:00+09:00"
     },
     {
       "id": "visa-go-kr-grant-notice",
@@ -120,67 +302,71 @@
         "zh-cn": "visa.go.kr 公告·韩国法务部 서울출입국·외국인청（2027-01-02 确认）",
         "en": "visa.go.kr notices · Seoul Immigration Office (checked Jan 2, 2027)",
         "ko": "visa.go.kr 공지·법무부 서울출입국·외국인청(2027-01-02 확인)"
-      }
+      },
+      "updatedAt": "2027-01-02T11:50:00+09:00"
     },
     {
-      "id": "airport-transport-luggage-2027",
-      "date": "2027-01-02",
-      "pin": 3,
-      "url": "https://www.arex.or.kr/",
-      "sourceDate": "2026-12",
-      "keywords": "airport arex bus luggage storage t-money climate card 공항 짐보관 机场 行李 寄放 寄物",
+      "id": "earrival-card-extension-2027-01-25",
+      "date": "2027-01-01",
+      "pin": 1,
+      "endDate": "2027-01-25",
+      "url": "https://www.e-arrivalcard.go.kr/",
+      "sourceDate": "2027-01-01",
+      "keywords": "e-arrival card arrival card paper card immigration 입국카드 入境卡 入境卡 keta",
       "tag": {
-        "zh-tw": "交通",
-        "zh-cn": "交通",
-        "en": "Transport",
-        "ko": "교통"
+        "zh-tw": "入境",
+        "zh-cn": "入境",
+        "en": "Arrival",
+        "ko": "입국"
       },
       "title": {
-        "zh-tw": "仁川・金浦機場交通與行李寄放：費用與加價注意事項",
-        "zh-cn": "仁川·金浦机场交通与行李寄存：费用与附加费注意事项",
-        "en": "Incheon & Gimpo airports: transport and luggage storage fares, plus the surcharges to check",
-        "ko": "인천·김포공항 교통·짐 보관 요금과 추가금 체크포인트"
+        "zh-tw": "韓國電子入境卡維護延長至 2027-01-25 — 期間請填免費紙本入境卡",
+        "zh-cn": "韩国电子入境卡维护延长至 2027-01-25 — 期间请填免费纸质入境卡",
+        "en": "Korea e-Arrival Card maintenance extended to Jan 25, 2027 — use the free paper card",
+        "ko": "한국 전자입국카드(e-Arrival Card) 시스템 점검 2027-01-25까지 연장 — 기간 중 무료 종이 입국카드 작성"
       },
       "conclusion": {
-        "zh-tw": "機場交通・行李寄放費用一次看 + 加價注意",
-        "zh-cn": "机场交通·行李寄存费用一次看 + 附加费注意",
-        "en": "Airport transport & luggage fares at a glance + surcharges",
-        "ko": "공항 교통·짐 보관 요금 한눈에 + 추가금 주의"
+        "zh-tw": "1/25 前電子入境卡停用 → 改填免費紙本入境卡",
+        "zh-cn": "1/25 前电子入境卡停用 → 改填免费纸质入境卡",
+        "en": "e-Arrival Card paused until 1/25 → use the free paper card",
+        "ko": "1/25까지 전자입국카드 중단 → 무료 종이 입국카드 작성"
       },
       "bullets": {
         "zh-tw": [
-          "AREX 直達 ₩13,000（不能用 T-money）・普通列車 ₩4,750–5,350・機場巴士 ₩16,000–18,000",
-          "氣候同行卡不能從機場站出發、也不能搭機場巴士；一次性卡 +₩100",
-          "行李寄放：仁川 T1 짐캐리・T2 한진택배 24h ₩5,000–10,000・地鐵 또타라커 4h ₩2,200–4,400"
+          "維護延長至 2027-01-25（韓國時間）— 維護期間電子版無法提交",
+          "機上或入境審查前領取免費紙本卡；先截圖第一晚住宿的英文名稱・地址・電話",
+          "持有效 K-ETA、SES 自動通關或韓國居留證者免填"
         ],
         "zh-cn": [
-          "AREX 直达 ₩13,000（不能用 T-money）·普通列车 ₩4,750–5,350·机场大巴 ₩16,000–18,000",
-          "气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +₩100",
-          "行李寄存：仁川 T1 짐캐리·T2 한진택배 24h ₩5,000–10,000·地铁 또타라커 4h ₩2,200–4,400"
+          "维护延长至 2027-01-25（韩国时间）— 维护期间电子版无法提交",
+          "机上或入境审查前领取免费纸质卡；先截图第一晚住宿的英文名称·地址·电话",
+          "持有效 K-ETA、SES 自动通关或韩国居留证者免填"
         ],
         "en": [
-          "AREX Express ₩13,000 (no T-money) · all-stop ₩4,750–5,350 · airport bus ₩16,000–18,000",
-          "The Climate Card cannot start at the airport or be used on airport buses; a one-time card costs +₩100",
-          "Luggage: Incheon T1 짐캐리 / T2 한진택배 24h ₩5,000–10,000; Metro 또타라커 4h ₩2,200–4,400"
+          "Maintenance now runs to Jan 25, 2027 (KST) — the e-form cannot be submitted",
+          "Pick up a free paper card on board or at the airport; screenshot your first hotel's English name, address and phone",
+          "Valid K-ETA, registered SES automated immigration or a Korean residence card = not needed"
         ],
         "ko": [
-          "AREX 직통 ₩13,000(T-money 불가) · 일반열차 ₩4,750–5,350 · 공항버스 ₩16,000–18,000",
-          "기후동행카드는 공항역 출발·공항버스 사용 불가, 1회용 카드 +₩100",
-          "짐 보관: 인천 T1 짐캐리·T2 한진택배 24h ₩5,000–10,000 · 지하철 또타라커 4h ₩2,200–4,400"
+          "시스템 점검 2027-01-25(한국시간)까지 연장 — 기간 중 전자 양식 제출 불가",
+          "기내·공항에서 무료 종이 카드 작성. 첫 숙소 영문 이름·주소·전화 미리 캡처",
+          "유효 K-ETA·SES 자동출입국·외국인등록증 소지자는 면제"
         ]
       },
       "summary": {
-        "zh-tw": "AREX 直達列車 ₩13,000（T1 43 分・T2 51 分，不能用 T-money）；普通列車 T1 ₩4,750・T2 ₩5,350（弘大・孔德 ₩4,650，一次性交通卡 +₩100）；機場巴士一般 ₩17,000・KAL ₩18,000・經金浦機場 6003・6014 ₩16,000，深夜有 N6000・N6002・N6701・N6703。加價注意：氣候同行卡不能從機場站出發，也不能搭機場巴士；沒帶 T-money 買一次性卡多 ₩100（押金 ₩500 可退）。行李寄放：仁川 T1「짐캐리」24 小時 ₩5,000–10,000（依最長邊）・T2「한진택배」24 小時 ₩5,000–10,000（T1 沒有 한진택배，兩邊不能互領）・首爾地鐵「또타라커」平日 4 小時 ₩2,200–4,400，超時每小時加收。",
-        "zh-cn": "AREX 直达列车 ₩13,000（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 ₩4,750·T2 ₩5,350（弘大·孔德 ₩4,650，一次性交通卡 +₩100）；机场大巴一般 ₩17,000·KAL ₩18,000·经金浦机场 6003·6014 ₩16,000，深夜有 N6000·N6002·N6701·N6703。附加费注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 ₩100（押金 ₩500 可退）。行李寄存：仁川 T1「짐캐리」24 小时 ₩5,000–10,000（按最长边）·T2「한진택배」24 小时 ₩5,000–10,000（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 ₩2,200–4,400，超时每小时加收。",
-        "en": "AREX Express ₩13,000 (T1 43 min, T2 51 min; T-money not accepted); All-stop T1 ₩4,750 / T2 ₩5,350 (Hongdae · Gongdeok ₩4,650; one-time card +₩100); airport bus ₩17,000, KAL ₩18,000, via Gimpo 6003 · 6014 ₩16,000, late-night N6000 · N6002 · N6701 · N6703. Surcharges to know: the Climate Card cannot start at the airport or be used on airport buses; without a T-money card a single-use ticket costs ₩100 more (₩500 deposit refundable). Luggage storage: Incheon T1 '짐캐리' 24h ₩5,000–10,000 (by longest side); T2 '한진택배' 24h ₩5,000–10,000 (not at T1, and the two cannot collect for each other); Seoul Metro '또타라커' weekdays 4h ₩2,200–4,400, then hourly charges apply.",
-        "ko": "AREX 직통열차 ₩13,000(T1 43분·T2 51분, T-money 사용 불가), 일반열차 T1 ₩4,750·T2 ₩5,350(홍대·공덕 ₩4,650, 1회용 교통카드 +₩100), 공항버스 일반 ₩17,000·KAL ₩18,000·김포공항 경유 6003·6014 ₩16,000, 심야 N6000·N6002·N6701·N6703. 추가금 주의: 기후동행카드는 공항역 출발과 공항버스에서 쓸 수 없고, T-money가 없으면 1회용 카드에 ₩100가 더 붙습니다(보증금 ₩500 환급). 짐 보관: 인천 T1 짐캐리 24시간 ₩5,000–10,000(가장 긴 변 기준), T2 한진택배 24시간 ₩5,000–10,000(T1에는 한진택배가 없고, 두 곳은 서로 찾을 수 없음), 서울 지하철 또타라커 평일 4시간 ₩2,200–4,400, 초과 시 시간당 추가."
+        "zh-tw": "原定 1/6 恢復，官方公告再延 19 天至 1/25（韓國時間）。維護期間電子版無法填寫，請在機上或入境審查前領取免費紙本卡。持有效 K-ETA、已完成 SES 自動通關或持韓國居留證者免填；台灣・香港・澳門的 K-ETA 免申請延長至 2027-12-31，但「免申請」不等於持有有效 K-ETA，維護期間仍要填紙本卡。出發前先截圖第一晚住宿的英文名稱、地址與電話，並帶一支原子筆。",
+        "zh-cn": "原定 1/6 恢复，官方公告再延 19 天至 1/25（韩国时间）。维护期间电子版无法填写，请在机上或入境审查前领取免费纸质卡。持有效 K-ETA、已完成 SES 自动通关或持韩国居留证者免填；台湾·香港·澳门的 K-ETA 免申请延长至 2027-12-31，但「免申请」不等于持有有效 K-ETA，维护期间仍要填纸质卡。出发前先截图第一晚住宿的英文名称、地址与电话，并带一支笔。",
+        "en": "Originally due back on Jan 6, the portal is now closed until Jan 25 (KST). While it is down the electronic form cannot be submitted — pick up a free paper arrival card on board or at the airport before immigration. Travellers with a valid K-ETA, registered SES automated immigration or a Korean residence card do not need one. Taiwan, Hong Kong and Macau K-ETA waivers run to Dec 31, 2027, but a waiver is not the same as holding a valid K-ETA — during maintenance you still fill in the paper card. Screenshot your first hotel's English name, address and phone before you fly, and bring a pen.",
+        "ko": "원래 1월 6일 재개 예정이던 전자입국카드 시스템이 1월 25일(한국시간)까지 19일 더 연장됐습니다. 점검 기간에는 전자 양식을 제출할 수 없어 기내 또는 공항 입국심사 전에 받는 무료 종이 입국카드를 작성해야 합니다. 유효한 K-ETA, SES 자동출입국심사 등록자, 외국인등록증 소지자는 면제입니다. 대만·홍콩·마카오 K-ETA 한시 면제는 2027-12-31까지지만 '면제'는 '유효 K-ETA 보유'가 아니므로 점검 기간에는 종이 카드가 필요합니다. 출발 전 첫 숙소의 영문 이름·주소·전화번호를 캡처하고 볼펜을 챙기세요."
       },
       "source": {
-        "zh-tw": "AREX・인천국제공항・서울교통공사 官方公告（2026.12 確認）",
-        "zh-cn": "AREX·인천국제공항·서울교통공사 官方公告（2026.12 确认）",
-        "en": "AREX · Incheon Airport · Seoul Metro official notices (checked Dec 2026)",
-        "ko": "AREX·인천국제공항·서울교통공사 공식 안내(2026.12 확인)"
-      }
+        "zh-tw": "e-Arrival Card 官方公告（2027-01-01 確認）",
+        "zh-cn": "e-Arrival Card 官方公告（2027-01-01 确认）",
+        "en": "e-Arrival Card official notice (checked Jan 1, 2027)",
+        "ko": "e-Arrival Card 공식 공지(2027-01-01 확인)"
+      },
+      "updatedAt": "2027-01-02T11:40:00+09:00"
     }
-  ]
+  ],
+  "updatedAt": "2027-01-02T12:10:00+09:00"
 }
