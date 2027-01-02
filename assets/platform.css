@@ -49,6 +49,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .nav a:hover{color:var(--gold-soft);background:rgba(201,169,110,.08)}
 .nav a.nav-cta{color:var(--gold-soft);border:1px solid var(--line);margin-left:6px;padding:7px 13px;border-radius:999px}
 .nav a[aria-current="page"]{color:var(--gold-soft)}
+/* v3.5: the Local Help tab pops out of the outline row — solid champagne gold fill, dark bold text, soft gold glow */
+.nav a.nav-help{background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);color:#0b0b0c;font-weight:700;border-radius:999px;box-shadow:0 0 12px rgba(212,175,106,.28);transition:color .18s,filter .18s,box-shadow .18s}
+.nav a.nav-help:hover,.nav a.nav-help:focus-visible{background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);color:#0b0b0c;filter:brightness(1.07);box-shadow:0 0 16px rgba(212,175,106,.42)}
+.nav a.nav-help[aria-current="page"]{background:linear-gradient(135deg,#EBD6A8 0%,#CDAF74 100%);color:#0b0b0c;box-shadow:0 0 0 1px rgba(230,210,168,.55),0 0 16px rgba(212,175,106,.45)}
 .lang{position:relative;flex-shrink:0}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--gold-soft);font-size:12.5px;letter-spacing:.02em;cursor:pointer;white-space:nowrap}
 .lang-btn svg{width:10px;height:10px;transition:transform .2s}
@@ -390,12 +394,14 @@ html[data-fx="0"] .cur-toggle,html[data-fx="0"] .cur-toggle-note{display:none!im
 @media (max-width:900px){
   .header-inner{gap:8px}
   .menu-btn{display:inline-flex;margin-left:0}
-  .m-con{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 12px;margin-left:auto;border:1px solid var(--gold);border-radius:999px;background:rgba(201,169,110,.12);color:var(--gold-soft);font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1;text-decoration:none;white-space:nowrap;flex-shrink:0}
-  .m-con:hover,.m-con:focus-visible{background:rgba(201,169,110,.2)}
+  .m-con{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 12px;margin-left:auto;border:1px solid rgba(230,210,168,.5);border-radius:999px;background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);color:#0b0b0c;font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1;text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:0 0 12px rgba(212,175,106,.28);transition:color .18s,filter .18s,box-shadow .18s}
+  .m-con:hover,.m-con:focus-visible{background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);color:#0b0b0c;filter:brightness(1.07);box-shadow:0 0 16px rgba(212,175,106,.42)}
+  .m-con:focus-visible{border-radius:999px}
   .nav{display:none;position:absolute;left:calc(-1 * clamp(20px,5vw,40px));right:calc(-1 * clamp(20px,5vw,40px));top:60px;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px clamp(20px,5vw,40px) 14px;background:#0D1015;border-bottom:1px solid var(--line);box-shadow:0 24px 44px rgba(0,0,0,.5);z-index:65}
   .nav-open .nav{display:flex}
   .nav a{padding:12px 4px;font-size:14.5px;border-bottom:1px solid var(--line2);border-radius:0}
   .nav a.nav-cta{margin:10px 0 0;border:1px solid var(--line);border-radius:999px;padding:11px 16px;text-align:center}
+  .nav a.nav-help{margin:8px 0 0;padding:11px 16px;border-radius:999px;border-bottom:0;text-align:center}
   .lang{margin-left:0}
 }
 @media (min-width:901px) and (max-width:1023px){
