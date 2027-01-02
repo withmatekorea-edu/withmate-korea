@@ -20,8 +20,8 @@
    - Trends & events: 2026 Seoul Winter Festival — Seoul Light Gwanghwamun & Gwanghwamun Market (to 2027-01-10); Seoul Lantern Festival & Seoul Light DDP (to 2027-01-31); Seoul Plaza Ice Rink ₩1,000 (to 2027-02-09).
 4. Korea Alert Email signup — free, no spam; stored in a Google Form.
 5. Q&A — OFFICIAL FAQ (3, with public sources) + questions board + guest ask form.
-6. Premium Concierge (paid, optional) with Google Maps rating 5.0 · 10 reviews.
-7. Partners — free listing for Korean businesses: https://withmatekorea.com/partner/ · Concierge page: /en/concierge/ (preview)
+6. Local Help (현지 도움 / 代訂・協助 / 代订·协助, paid, optional — /ko/concierge/, /en/concierge/, /zh-tw/concierge/, /zh-cn/concierge/): phone calls, bookings, interpretation, lost items, airport pickup, tickets, courier and errands, with published price ranges, a free request form (reply by email within 24 business hours) and Google Maps rating 5.0 · 10 reviews.
+7. Partners — free listing for Korean businesses: https://withmatekorea.com/partner/
 
 ## Compare detail page (/compare/)
 - Personal color: five studios with published prices (₩60,000–154,000), language support, booking notes and source dates.
