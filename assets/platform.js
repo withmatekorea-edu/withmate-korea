@@ -1,46 +1,57 @@
-/* WITHMATE KOREA — platform v2 (2027-01-02)
-   - header: language menu, mobile nav
-   - news: renders /news.json in the page language (inline fallback stays if the fetch fails)
-   - livebar: Seoul weather + KRW exchange rates (free, no-key APIs). Hidden silently on failure. */
+/* WITHMATE KOREA — platform v3 (2027-01-02)
+   header lang menu + mobile nav · live strip (Seoul weather + today's rate CNY/TWD/USD)
+   · feed tabs + integrated search · D-day badges · KRW/TWD/CNY currency & live ≈ notes
+   · compare calculators · news.json renderer · email alert (Google Form) · Q&A (Google Form + qna.json) */
 (function () {
   'use strict';
 
-  /* ---------- small DOM helper ---------- */
+  /* ---------- forms (real storage: Google Forms owned by withmate.korea@gmail.com) ---------- */
+  var ALERT_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeemPpHYFKIB81MN3bhPBZH8FfsLtYEDSnt1PPQHfC4PzlPvw/formResponse';
+  var ALERT_ENTRY = { email: 'entry.1724324704', lang: 'entry.37850047' };
+  var QNA_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScktMrD2saywr_K2ElShBg94ySpNyuf4RTPYgLdSKDGONSuPg/formResponse';
+  var QNA_ENTRY = { nick: 'entry.1510190212', cat: 'entry.1299735374', q: 'entry.2120588656', email: 'entry.298655127', lang: 'entry.2048009641' };
+  var LANG_VAL = { 'zh-tw': '繁體中文', 'zh-cn': '简体中文', 'en': 'English', 'ko': '한국어' };
+
+  var I18N = {};
+  try { I18N = JSON.parse(document.getElementById('wm-i18n').textContent); } catch (e) {}
+  var pageLang = document.documentElement.getAttribute('lang') || 'en';
+  var langCode = document.body.getAttribute('data-lang') || 'en';
+
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
     if (text != null) n.textContent = text;
     return n;
   }
+  function fmtInt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function trim(s, n) { s = String(s == null ? '' : s).trim(); return s.length > n ? s.slice(0, n) : s; }
 
-  /* ---------- language cookie (lets the root auto-detect respect an explicit choice) ---------- */
+  /* ---------- language cookie ---------- */
   function setLangCookie(code) {
     try { document.cookie = 'wm_lang=' + encodeURIComponent(code) + '; path=/; max-age=31536000; SameSite=Lax'; } catch (e) {}
   }
-
-  /* ---------- header: language dropdown ---------- */
   var lang = document.querySelector('.lang');
   if (lang) {
-    var btn = lang.querySelector('.lang-btn');
-    if (btn) {
-      btn.addEventListener('click', function (e) {
+    var lbtn = lang.querySelector('.lang-btn');
+    if (lbtn) {
+      lbtn.addEventListener('click', function (e) {
         e.stopPropagation();
         var open = lang.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        lbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     }
     document.addEventListener('click', function (e) {
-      if (!lang.contains(e.target)) { lang.classList.remove('open'); btn && btn.setAttribute('aria-expanded', 'false'); }
+      if (!lang.contains(e.target)) { lang.classList.remove('open'); if (lbtn) lbtn.setAttribute('aria-expanded', 'false'); }
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { lang.classList.remove('open'); btn && btn.setAttribute('aria-expanded', 'false'); }
+      if (e.key === 'Escape') { lang.classList.remove('open'); if (lbtn) lbtn.setAttribute('aria-expanded', 'false'); }
     });
     Array.prototype.forEach.call(lang.querySelectorAll('.lang-menu a[data-lang]'), function (a) {
       a.addEventListener('click', function () { setLangCookie(a.getAttribute('data-lang')); });
     });
   }
 
-  /* ---------- header: mobile nav ---------- */
+  /* ---------- mobile nav ---------- */
   var menuBtn = document.getElementById('menuBtn');
   if (menuBtn) {
     menuBtn.addEventListener('click', function () {
@@ -55,63 +66,71 @@
     });
   }
 
-  /* ---------- news: /news.json ---------- */
-  var list = document.getElementById('newsList');
-  if (list) {
-    var pageLang = list.getAttribute('data-lang') || 'en';
-    var L_SOURCE = list.getAttribute('data-source') || 'Source';
-    var L_MORE = list.getAttribute('data-more') || 'Official notice';
-    function pick(v) {
-      if (!v) return '';
-      if (typeof v === 'string') return v;
-      return v[pageLang] || v.en || '';
-    }
-    function renderNews(data) {
-      if (!data || !Array.isArray(data.items) || !data.items.length) return;
-      var items = data.items.slice().sort(function (a, b) {
-        var p = (a.pin || 99) - (b.pin || 99);
-        if (p !== 0) return p;
-        return String(b.date || '').localeCompare(String(a.date || ''));
-      });
-      var frag = document.createDocumentFragment();
-      items.forEach(function (it) {
-        var li = el('li', 'news-item');
-        var side = el('div', 'news-side');
-        side.appendChild(el('span', 'news-date', it.date || ''));
-        side.appendChild(el('span', 'news-tag', pick(it.tag)));
-        var body = el('div', 'news-body');
-        body.appendChild(el('h3', 'news-title', pick(it.title)));
-        body.appendChild(el('p', 'news-sum', pick(it.summary)));
-        var src = el('p', 'news-src');
-        var s = pick(it.source);
-        src.appendChild(el('span', '', (s ? L_SOURCE + ': ' + s : '')));
-        if (it.url) {
-          var a = el('a', '', L_MORE + ' ↗');
-          a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
-          src.appendChild(a);
-        }
-        body.appendChild(src);
-        li.appendChild(side);
-        li.appendChild(body);
-        frag.appendChild(li);
-      });
-      list.innerHTML = '';
-      list.appendChild(frag);
-      var up = document.getElementById('newsUpdated');
-      if (up && data.updated) up.textContent = data.updated;
-    }
-    if (location.protocol === 'http:' || location.protocol === 'https:') {
-      fetch('/news.json', { cache: 'no-store' })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (d) { if (d) renderNews(d); })
-        .catch(function () {});
-    }
+  /* ---------- FX (live only, no fake fallback) ---------- */
+  var FX = null;
+  var cur = 'KRW';
+  try { cur = localStorage.getItem('wm_cur') || 'KRW'; } catch (e) {}
+  if (['KRW', 'TWD', 'CNY'].indexOf(cur) < 0) cur = 'KRW';
+
+  function priceText(krw) {
+    if (cur === 'TWD' && FX) return 'NT$' + fmtInt(krw * FX.TWD);
+    if (cur === 'CNY' && FX) return '¥' + fmtInt(krw * FX.CNY);
+    return '₩' + fmtInt(krw);
+  }
+  function applyCurrency() {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-krw]'), function (n) {
+      var v = Number(n.getAttribute('data-krw'));
+      if (!isNaN(v)) n.textContent = priceText(v);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.cur-toggle [data-cur]'), function (b) {
+      var on = b.getAttribute('data-cur') === cur;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    paintFxNotes();
+    Array.prototype.forEach.call(document.querySelectorAll('.calc'), updateCalc);
+  }
+  function paintFxNotes() {
+    var show = !!(FX && cur === 'KRW');
+    Array.prototype.forEach.call(document.querySelectorAll('[data-fxnote]'), function (n) {
+      var v = Number(n.getAttribute('data-fxnote'));
+      if (!show || isNaN(v)) { n.textContent = ''; n.hidden = true; return; }
+      n.hidden = false;
+      n.textContent = '≈ NT$' + fmtInt(v * FX.TWD) + ' · ≈ ¥' + fmtInt(v * FX.CNY);
+    });
+  }
+  var fxPromise = null;
+  function loadFx() {
+    if (fxPromise) return fxPromise;
+    fxPromise = fetch('https://open.er-api.com/v6/latest/KRW').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var r = d && d.rates;
+      if (r && r.TWD && r.CNY && r.USD) {
+        FX = { TWD: r.TWD, CNY: r.CNY, USD: r.USD };
+        document.documentElement.setAttribute('data-fx', '1');
+        return FX;
+      }
+      throw new Error('fx');
+    }).catch(function () {
+      FX = null;
+      document.documentElement.setAttribute('data-fx', '0');
+      return null;
+    });
+    return fxPromise;
   }
 
-  /* ---------- livebar: Seoul weather + KRW rates ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.cur-toggle [data-cur]'), function (b) {
+    b.addEventListener('click', function () {
+      cur = b.getAttribute('data-cur');
+      try { localStorage.setItem('wm_cur', cur); } catch (e) {}
+      applyCurrency();
+    });
+  });
+
+  /* ---------- live strip: Seoul weather + today's rate (CNY · TWD · USD) ---------- */
   var lb = document.getElementById('livebar');
   if (lb && (location.protocol === 'http:' || location.protocol === 'https:')) {
     var lbLang = lb.getAttribute('data-lang') || 'en';
+    var fxLabel = lb.getAttribute('data-fx-label') || "Today's Rate";
     var W = {
       'zh-tw': { city: '首爾', clear: '晴', mclear: '大致晴朗', pcloud: '局部多雲', cloud: '陰', fog: '霧', drizzle: '毛毛雨', rain: '雨', snow: '雪', shower: '陣雨', snowshower: '陣雪', storm: '雷雨' },
       'zh-cn': { city: '首尔', clear: '晴', mclear: '大致晴朗', pcloud: '局部多云', cloud: '阴', fog: '雾', drizzle: '毛毛雨', rain: '雨', snow: '雪', shower: '阵雨', snowshower: '阵雪', storm: '雷雨' },
@@ -119,7 +138,7 @@
       'ko': { city: '서울', clear: '맑음', mclear: '대체로 맑음', pcloud: '구름 조금', cloud: '흐림', fog: '안개', drizzle: '이슬비', rain: '비', snow: '눈', shower: '소나기', snowshower: '눈 소나기', storm: '뇌우' }
     }[lbLang] || null;
     if (W) {
-      var wText = null, fxTwd = null, fxUsd = null;
+      var wText = null, fxParts = null;
       function weatherKey(c) {
         c = Number(c);
         if (c === 0) return 'clear';
@@ -135,39 +154,443 @@
         if (c >= 95) return 'storm';
         return 'cloud';
       }
-      function fmtInt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
-      function paint() {
-        var parts = [];
-        if (wText) parts.push(wText);
-        if (fxTwd) parts.push(fxTwd);
-        if (fxUsd) parts.push(fxUsd);
-        if (!parts.length) { lb.hidden = true; return; }
+      function rateText(code, v) {
+        var num = v >= 100 ? fmtInt(v) : (Math.round(v * 10) / 10).toFixed(1);
+        return '1 ' + code + ' ≈ ' + num + ' KRW';
+      }
+      function paintLive() {
+        if (!wText && !fxParts) { lb.hidden = true; return; }
         var inner = lb.querySelector('.livebar-inner');
         if (!inner) return;
         inner.innerHTML = '';
-        parts.forEach(function (p, i) {
-          if (i > 0) inner.appendChild(el('span', 'live-sep', '·'));
-          inner.appendChild(el('span', 'live-item', p));
-        });
+        if (wText) inner.appendChild(el('span', 'live-group live-wx', wText));
+        if (wText && fxParts) inner.appendChild(el('span', 'livebar-sep', '|'));
+        if (fxParts) {
+          var g = el('span', 'live-group live-fx');
+          g.appendChild(el('span', 'live-fx-label', fxLabel));
+          fxParts.forEach(function (p, i) {
+            if (i > 0) g.appendChild(el('span', 'live-sep', '·'));
+            g.appendChild(el('span', 'live-fx-item', p));
+          });
+          inner.appendChild(g);
+        }
         lb.hidden = false;
       }
       var weatherUrl = 'https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m,weather_code&timezone=Asia%2FSeoul';
-      var fxUrl = 'https://open.er-api.com/v6/latest/KRW';
-      var tW = fetch(weatherUrl).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-        var cur = d && d.current;
-        if (!cur || typeof cur.temperature_2m !== 'number') return;
-        var t = Math.round(cur.temperature_2m);
-        wText = W.city + ' ' + (t <= 0 ? '−' : '') + Math.abs(t) + '°C ' + W[weatherKey(cur.weather_code)];
-        paint();
+      fetch(weatherUrl).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        var c = d && d.current;
+        if (!c || typeof c.temperature_2m !== 'number') return;
+        var t = Math.round(c.temperature_2m);
+        wText = W.city + ' ' + (t < 0 ? '−' : '') + Math.abs(t) + '°C ' + (W[weatherKey(c.weather_code)] || '');
+        paintLive();
       }).catch(function () {});
-      var tF = fetch(fxUrl).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-        var r = d && d.rates;
-        if (!r || !r.TWD || !r.USD) return;
-        fxTwd = '1 TWD ≈ ' + (1 / r.TWD).toFixed(1) + ' KRW';
-        fxUsd = '1 USD ≈ ' + fmtInt(1 / r.USD) + ' KRW';
-        paint();
-      }).catch(function () {});
-      void tW; void tF;
+      loadFx().then(function (fx) {
+        if (!fx) return;
+        fxParts = [
+          rateText('CNY', 1 / fx.CNY),
+          rateText('TWD', 1 / fx.TWD),
+          rateText('USD', 1 / fx.USD)
+        ];
+        paintLive();
+        applyCurrency();
+      });
+    }
+  } else if (lb) {
+    /* local file preview: no network */
+    document.documentElement.setAttribute('data-fx', '0');
+  }
+
+  /* ---------- calculators (compare page) ---------- */
+  function updateCalc(c) {
+    var sel = c.querySelector('[data-base]');
+    if (!sel) return;
+    var opt = sel.options[sel.selectedIndex];
+    if (!opt) return;
+    var lo = Number(opt.getAttribute('data-min')) || 0;
+    var hi = Number(opt.getAttribute('data-max')) || 0;
+    Array.prototype.forEach.call(c.querySelectorAll('input[type="checkbox"][data-add-min]'), function (cb) {
+      if (cb.checked) {
+        lo += Number(cb.getAttribute('data-add-min')) || 0;
+        hi += Number(cb.getAttribute('data-add-max')) || 0;
+      }
+    });
+    var outEl = c.querySelector('.calc-out');
+    var fxEl = c.querySelector('.calc-fx');
+    if (outEl) {
+      if (cur === 'TWD' && FX) outEl.textContent = 'NT$' + fmtInt(lo * FX.TWD) + ' – NT$' + fmtInt(hi * FX.TWD);
+      else if (cur === 'CNY' && FX) outEl.textContent = '¥' + fmtInt(lo * FX.CNY) + ' – ¥' + fmtInt(hi * FX.CNY);
+      else outEl.textContent = '₩' + fmtInt(lo) + ' – ₩' + fmtInt(hi);
+    }
+    if (fxEl) {
+      if (FX && cur === 'KRW') {
+        fxEl.hidden = false;
+        fxEl.textContent = '≈ NT$' + fmtInt(lo * FX.TWD) + '–' + fmtInt(hi * FX.TWD) + ' · ≈ ¥' + fmtInt(lo * FX.CNY) + '–' + fmtInt(hi * FX.CNY);
+      } else if (FX) {
+        fxEl.hidden = false;
+        fxEl.textContent = '≈ ₩' + fmtInt(lo) + ' – ₩' + fmtInt(hi);
+      } else {
+        fxEl.hidden = true;
+        fxEl.textContent = '';
+      }
     }
   }
+  Array.prototype.forEach.call(document.querySelectorAll('.calc'), function (c) {
+    c.addEventListener('change', function () { updateCalc(c); });
+  });
+
+  /* ---------- D-day badges ---------- */
+  function updateDdl() {
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    Array.prototype.forEach.call(document.querySelectorAll('.ddl[data-end]'), function (n) {
+      var p = String(n.getAttribute('data-end')).split('-');
+      if (p.length !== 3) return;
+      var end = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+      var days = Math.round((end - today) / 86400000);
+      if (days > 0) {
+        n.textContent = '~' + n.getAttribute('data-end') + ' · ' + (I18N.dday || 'D-{n}').replace('{n}', days);
+        n.classList.remove('is-over');
+      } else if (days === 0) {
+        n.textContent = '~' + n.getAttribute('data-end') + ' · D-DAY';
+        n.classList.remove('is-over');
+      } else {
+        n.textContent = '~' + n.getAttribute('data-end') + ' · ' + (I18N.ended || 'Ended');
+        n.classList.add('is-over');
+      }
+    });
+  }
+
+  /* ---------- feed: tabs + search + Q&A category filter ---------- */
+  var grid = document.getElementById('feedGrid');
+  var searchInput = document.getElementById('siteSearch');
+  var searchForm = document.getElementById('searchForm');
+  var searchInfo = document.getElementById('searchInfo');
+  var feedTabs = Array.prototype.slice.call(document.querySelectorAll('#feedTabs .tab'));
+  var qnaTabs = Array.prototype.slice.call(document.querySelectorAll('#qnaTabs .tab'));
+  var state = { tab: 'all', q: '', qcat: 'all' };
+
+  function applyFeed() {
+    var q = state.q;
+    var shown = 0;
+    if (grid) {
+      Array.prototype.forEach.call(grid.querySelectorAll('.fcard'), function (c) {
+        var cat = c.getAttribute('data-cat');
+        var okTab = q ? true : (state.tab === 'all' || cat === state.tab);
+        var okQ = !q || (c.getAttribute('data-search') || '').indexOf(q) >= 0;
+        var show = okTab && okQ;
+        c.hidden = !show;
+        if (show) shown++;
+      });
+    }
+    /* Q&A: official FAQ + published questions share category filter + search */
+    var faqShown = 0;
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item, .qna-item'), function (f) {
+      var okCat = state.qcat === 'all' || f.getAttribute('data-qcat') === state.qcat;
+      var okQ = !q || (f.getAttribute('data-search') || '').indexOf(q) >= 0;
+      var show = okCat && okQ;
+      f.hidden = !show;
+      if (show && f.classList.contains('faq-item')) faqShown++;
+    });
+    var faqNote = document.getElementById('faqCatNote');
+    if (faqNote) faqNote.hidden = (faqShown > 0) || (state.qcat === 'all' && !q);
+    var qnaEmpty = document.getElementById('qnaEmpty');
+    if (qnaEmpty) {
+      var list = document.getElementById('qnaList');
+      var hasItems = !!(list && list.querySelector('.qna-item:not([hidden])'));
+      qnaEmpty.hidden = hasItems;
+      if (!hasItems) {
+        var t = qnaEmpty.querySelector('[data-empty-text]');
+        if (t) {
+          if (state.qcat !== 'all') t.textContent = I18N.qnaEmptyCat || t.textContent;
+          else t.textContent = I18N.qnaEmpty || t.textContent;
+        }
+      }
+    }
+    if (searchInfo) {
+      if (q && grid) {
+        var tpl = shown > 0 ? (I18N.searchCount || '{n} results') : (I18N.noResult || 'No results');
+        searchInfo.textContent = tpl.replace('{n}', shown).replace('{q}', state.q);
+        searchInfo.hidden = false;
+      } else {
+        searchInfo.textContent = '';
+        searchInfo.hidden = true;
+      }
+    }
+  }
+  function setTab(t) {
+    state.tab = t;
+    feedTabs.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tab') === t ? 'true' : 'false'); });
+    applyFeed();
+  }
+  feedTabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (searchInput && searchInput.value.trim()) { searchInput.value = ''; state.q = ''; }
+      setTab(b.getAttribute('data-tab'));
+    });
+  });
+  qnaTabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.qcat = b.getAttribute('data-qcat') || 'all';
+      qnaTabs.forEach(function (x) { x.setAttribute('aria-selected', x.getAttribute('data-qcat') === state.qcat ? 'true' : 'false'); });
+      applyFeed();
+    });
+  });
+  function onSearchInput() {
+    if (!searchInput) return;
+    state.q = searchInput.value.trim().toLowerCase();
+    if (state.q) {
+      feedTabs.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tab') === 'all' ? 'true' : 'false'); });
+    }
+    applyFeed();
+  }
+  if (searchInput) {
+    var sTimer = null;
+    searchInput.addEventListener('input', function () {
+      clearTimeout(sTimer);
+      sTimer = setTimeout(onSearchInput, 120);
+    });
+  }
+  if (searchForm) {
+    searchForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      onSearchInput();
+      var feed = document.getElementById('feed');
+      if (feed) try { feed.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err) { feed.scrollIntoView(); }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-jump]'), function (a) {
+    a.addEventListener('click', function (e) {
+      var j = a.getAttribute('data-jump');
+      if (!grid) return; /* compare page: just follow the link */
+      e.preventDefault();
+      var feed = document.getElementById('feed');
+      if (j === 'qna') {
+        var qs = document.getElementById('qna');
+        if (qs) try { qs.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err2) { qs.scrollIntoView(); }
+        return;
+      }
+      if (j === 'search') {
+        var kw = a.getAttribute('data-q') || '';
+        if (searchInput) { searchInput.value = kw; state.q = kw.toLowerCase(); }
+        state.tab = 'all';
+        feedTabs.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tab') === 'all' ? 'true' : 'false'); });
+      } else {
+        if (searchInput) { searchInput.value = ''; state.q = ''; }
+        state.tab = j;
+        feedTabs.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tab') === j ? 'true' : 'false'); });
+      }
+      applyFeed();
+      if (feed) try { feed.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err3) { feed.scrollIntoView(); }
+    });
+  });
+
+  /* ---------- news.json → feed cards (keeps server-rendered fallback) ---------- */
+  function escHtml(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function pick(v, lg) {
+    if (!v) return '';
+    if (typeof v === 'string') return v;
+    return v[lg] || v.en || '';
+  }
+  function newsCardHtml(it) {
+    var lg = langCode === 'zh-tw' ? 'zh-tw' : (langCode === 'zh-cn' ? 'zh-cn' : (langCode === 'ko' ? 'ko' : 'en'));
+    var title = pick(it.title, lg), concl = pick(it.conclusion, lg), tag = pick(it.tag, lg), src = pick(it.source, lg);
+    var sums = it.bullets ? (it.bullets[lg] || it.bullets.en || []) : [];
+    var search = (title + ' ' + concl + ' ' + sums.join(' ') + ' ' + tag + ' ' + (it.keywords || '')).toLowerCase();
+    var h = '';
+    h += '<article class="fcard" data-cat="news" data-news="1" data-news-id="' + escHtml(it.id) + '" data-search="' + escHtml(search) + '">';
+    h += '<div class="fcard-top"><span class="badge badge-news">' + escHtml(tag) + '</span><span class="fdate">' + escHtml(it.date || '') + '</span>';
+    if (it.endDate) h += '<span class="ddl" data-end="' + escHtml(it.endDate) + '">~' + escHtml(it.endDate) + '</span>';
+    h += '</div>';
+    h += '<h3 class="fcard-title">' + escHtml(title) + '</h3>';
+    h += '<p class="concl">' + escHtml(concl) + '</p>';
+    if (sums.length) {
+      h += '<ul class="fbullets">';
+      sums.forEach(function (b) { h += '<li>' + escHtml(b) + '</li>'; });
+      h += '</ul>';
+    }
+    h += '<details class="fdetails"><summary>' + escHtml(I18N.details || 'Details') + '</summary>';
+    h += '<p>' + escHtml(pick(it.summary, lg)) + '</p>';
+    h += '<p class="fsrc"><span>' + escHtml((I18N.source || 'Source') + ': ' + src) + '</span>';
+    if (it.url) h += '<a href="' + escHtml(it.url) + '" target="_blank" rel="noopener">' + escHtml(I18N.more || 'Official notice') + ' ↗</a>';
+    h += '<span class="fmeta-dates">' + escHtml((I18N.srcDate || 'Original notice') + ' ' + (it.sourceDate || it.date || '') + ' · ' + (I18N.checked || 'Page checked') + ' ' + (I18N.updated || '2027-01-02')) + '</span>';
+    h += '</p></details></article>';
+    return h;
+  }
+  function renderNews(data) {
+    if (!grid || !data || !Array.isArray(data.items) || !data.items.length) return;
+    var items = data.items.slice().sort(function (a, b) {
+      var p = (a.pin || 99) - (b.pin || 99);
+      if (p !== 0) return p;
+      return String(b.date || '').localeCompare(String(a.date || ''));
+    });
+    var firstNews = grid.querySelector('[data-news="1"]');
+    var anchor = firstNews ? firstNews.parentNode : null;
+    var beforeNode = firstNews || null;
+    /* remove old news nodes, then insert rendered ones before the first shop card (or at end) */
+    Array.prototype.forEach.call(grid.querySelectorAll('[data-news="1"]'), function (n) { n.parentNode.removeChild(n); });
+    var shopNode = grid.querySelector('[data-cat="shop"]');
+    var tmp = document.createElement('div');
+    tmp.innerHTML = items.map(newsCardHtml).join('');
+    while (tmp.firstChild) {
+      grid.insertBefore(tmp.firstChild, shopNode || null);
+    }
+    void anchor; void beforeNode;
+    updateDdl();
+    applyFeed();
+  }
+
+  function restoreCurated(groups) {
+    /* news.json renderer keeps the curated order: compare cards → news → shop → trend */
+    if (!grid) return;
+    var order = ['compare', 'news', 'shop', 'trend'];
+    order.forEach(function (cat) {
+      Array.prototype.forEach.call(grid.querySelectorAll('[data-cat="' + cat + '"]'), function (n) { grid.appendChild(n); });
+    });
+  }
+
+  if (grid && (location.protocol === 'http:' || location.protocol === 'https:')) {
+    fetch('/news.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && Array.isArray(d.items) && d.items.length) {
+          renderNews(d);
+          restoreCurated();
+          var up = document.getElementById('feedUpdated');
+          if (up && d.updated) up.textContent = d.updated;
+        }
+      }).catch(function () {});
+  }
+
+  /* ---------- Q&A published list (qna.json; empty = honest empty state) ---------- */
+  function qnaItemHtml(it) {
+    var lg = langCode === 'zh-tw' ? 'zh-tw' : (langCode === 'zh-cn' ? 'zh-cn' : (langCode === 'ko' ? 'ko' : 'en'));
+    var q = pick(it.question, lg), a = pick(it.answer, lg), nick = it.nickname || 'Guest';
+    var catLabel = (I18N.cats && I18N.cats[it.category]) || it.category || '';
+    var h = '<article class="qna-item" data-qcat="' + escHtml(it.category || 'living') + '" data-search="' + escHtml((q + ' ' + a + ' ' + nick + ' ' + catLabel).toLowerCase()) + '">';
+    h += '<div class="fcard-top"><span class="badge badge-news">' + escHtml(catLabel) + '</span><span class="fdate">' + escHtml(it.date || '') + '</span></div>';
+    h += '<p class="q">' + escHtml(q) + '</p><p class="fdate">— ' + escHtml(nick) + '</p>';
+    if (a) h += '<p class="a">' + escHtml(a) + '</p>';
+    h += '</article>';
+    return h;
+  }
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    fetch('/qna.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        var list = document.getElementById('qnaList');
+        if (!list || !d || !Array.isArray(d.items) || !d.items.length) return;
+        list.innerHTML = d.items.map(qnaItemHtml).join('');
+        var qe = document.getElementById('qnaEmpty');
+        if (qe) qe.hidden = true;
+        applyFeed();
+      }).catch(function () {});
+  }
+
+  /* ---------- Google Forms POST (real storage) ---------- */
+  function postForm(url, data) {
+    var body = new URLSearchParams();
+    Object.keys(data).forEach(function (k) {
+      if (data[k] != null && String(data[k]).trim() !== '') body.append(k, String(data[k]).trim());
+    });
+    return fetch(url, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: body
+    });
+  }
+
+  /* ---------- Email alert signup ---------- */
+  var alertForm = document.getElementById('alertForm');
+  if (alertForm) {
+    var alertInput = document.getElementById('alertEmail');
+    var alertMsg = document.getElementById('alertMsg');
+    var alertBtn = alertForm.querySelector('button[type="submit"]');
+    alertForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = (alertInput.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) {
+        alertMsg.className = 'sub-msg is-err';
+        alertMsg.textContent = I18N.alertEmailErr || 'Please enter a valid email.';
+        alertInput.focus();
+        return;
+      }
+      alertMsg.className = 'sub-msg';
+      alertMsg.textContent = I18N.sending || 'Sending…';
+      if (alertBtn) alertBtn.disabled = true;
+      var payload = {};
+      payload[ALERT_ENTRY.email] = v;
+      payload[ALERT_ENTRY.lang] = LANG_VAL[langCode] || 'English';
+      postForm(ALERT_URL, payload).then(function () {
+        alertMsg.className = 'sub-msg';
+        alertMsg.textContent = I18N.alertOk || 'Subscribed.';
+        alertForm.reset();
+      }).catch(function () {
+        alertMsg.className = 'sub-msg is-err';
+        alertMsg.textContent = I18N.alertErr || 'Could not send. Please try again.';
+      }).then(function () {
+        if (alertBtn) alertBtn.disabled = false;
+      });
+    });
+  }
+
+  /* ---------- Q&A ask form ---------- */
+  var askForm = document.getElementById('askForm');
+  if (askForm) {
+    var askMsg = document.getElementById('askMsg');
+    var askBtn = askForm.querySelector('button[type="submit"]');
+    function setErr(id, msg) {
+      var p = document.getElementById('err-' + id);
+      var wrap = askForm.querySelector('[data-field="' + id + '"]');
+      if (p) p.textContent = msg || '';
+      if (wrap) wrap.classList.toggle('is-invalid', !!msg);
+      return !msg;
+    }
+    askForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nick = askForm.elements.nickname.value.trim();
+      var cat = askForm.elements.category.value;
+      var q = askForm.elements.question.value.trim();
+      var email = askForm.elements.email.value.trim();
+      var ok = true;
+      ok = setErr('nickname', nick.length < 2 ? (I18N.askErrNick || 'Please enter a nickname (2+).') : '') && ok;
+      ok = setErr('category', !cat ? (I18N.askErrCat || 'Please choose a category.') : '') && ok;
+      ok = setErr('question', q.length < 10 ? (I18N.askErrQ || 'Please write at least 10 characters.') : (q.length > 1000 ? (I18N.askErrQ || 'Please shorten.') : '')) && ok;
+      ok = setErr('email', email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? (I18N.alertEmailErr || 'Please check the email.') : '') && ok;
+      if (!ok) {
+        askMsg.className = 'ask-msg is-err';
+        askMsg.textContent = I18N.askErrForm || 'Please check the highlighted fields.';
+        return;
+      }
+      askMsg.className = 'ask-msg';
+      askMsg.textContent = I18N.sending || 'Sending…';
+      if (askBtn) askBtn.disabled = true;
+      var payload = {};
+      payload[QNA_ENTRY.nick] = nick;
+      payload[QNA_ENTRY.cat] = cat;
+      payload[QNA_ENTRY.q] = q;
+      if (email) payload[QNA_ENTRY.email] = email;
+      payload[QNA_ENTRY.lang] = LANG_VAL[langCode] || 'English';
+      postForm(QNA_URL, payload).then(function () {
+        askMsg.className = 'ask-msg';
+        askMsg.textContent = I18N.qnaOk || 'Received.';
+        askForm.reset();
+      }).catch(function () {
+        askMsg.className = 'ask-msg is-err';
+        askMsg.textContent = I18N.qnaErr || 'Could not send. Please try again.';
+      }).then(function () {
+        if (askBtn) askBtn.disabled = false;
+      });
+    });
+  }
+
+  /* ---------- init ---------- */
+  updateDdl();
+  applyFeed();
+  loadFx().then(function () {
+    applyCurrency();
+    Array.prototype.forEach.call(document.querySelectorAll('.calc'), updateCalc);
+  });
 })();
