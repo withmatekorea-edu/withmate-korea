@@ -1,6 +1,6 @@
-/* WITHMATE KOREA — platform v3 (2027-01-02)
+/* WITHMATE KOREA — platform v3.3 (2027-01-02)
    header lang menu + mobile nav · live strip (Seoul weather + today's rate CNY/TWD/USD)
-   · feed tabs + integrated search · D-day badges · KRW/TWD/CNY currency & live ≈ notes
+   · feed tabs + integrated search · D-day badges · KRW/TWD/CNY/USD currency & live ≈ notes
    · compare calculators · news.json renderer · email alert (Google Form) · Q&A (Google Form + qna.json) */
 (function () {
   'use strict';
@@ -70,11 +70,29 @@
   var FX = null;
   var cur = 'KRW';
   try { cur = localStorage.getItem('wm_cur') || 'KRW'; } catch (e) {}
-  if (['KRW', 'TWD', 'CNY'].indexOf(cur) < 0) cur = 'KRW';
+  if (['KRW', 'TWD', 'CNY', 'USD'].indexOf(cur) < 0) cur = 'KRW';
+
+  /* USD: whole dollars from $1, cents below $1 so small fares never round down to $0 */
+  function fmtUsd(v) {
+    if (!(v > 0)) return '0';
+    if (v < 1) {
+      var c = Math.round(v * 100);
+      if (c < 1) c = 1;
+      if (c >= 100) return '0.99';
+      if (c % 10 === 0) return '0.' + (c / 10);
+      return c < 10 ? '0.0' + c : '0.' + c;
+    }
+    return fmtInt(v);
+  }
+  function usdRange(lo, hi) {
+    var a = fmtUsd(lo * FX.USD), b = fmtUsd(hi * FX.USD);
+    return a === b ? '$' + a : '$' + a + '–' + b;
+  }
 
   function priceText(krw) {
     if (cur === 'TWD' && FX) return 'NT$' + fmtInt(krw * FX.TWD);
     if (cur === 'CNY' && FX) return '¥' + fmtInt(krw * FX.CNY);
+    if (cur === 'USD' && FX) return '$' + fmtUsd(krw * FX.USD);
     return '₩' + fmtInt(krw);
   }
   function rangeText(lo, hi) {
@@ -86,6 +104,7 @@
       var c = fmtInt(lo * FX.CNY), d = fmtInt(hi * FX.CNY);
       return c === d ? '¥' + c : '¥' + c + '–' + d;
     }
+    if (cur === 'USD' && FX) return usdRange(lo, hi);
     return null;
   }
   function applyCurrency() {
@@ -115,7 +134,7 @@
       var v = Number(n.getAttribute('data-fxnote'));
       if (!show || isNaN(v)) { n.textContent = ''; n.hidden = true; return; }
       n.hidden = false;
-      n.textContent = '≈ NT$' + fmtInt(v * FX.TWD) + ' · ≈ ¥' + fmtInt(v * FX.CNY);
+      n.textContent = '≈ NT$' + fmtInt(v * FX.TWD) + ' · ≈ ¥' + fmtInt(v * FX.CNY) + ' · ≈ $' + fmtUsd(v * FX.USD);
     });
   }
   var fxPromise = null;
@@ -246,6 +265,7 @@
     var outEl = c.querySelector('.calc-out');
     var fxEl = c.querySelector('.calc-fx');
     function money(a, b, code) {
+      if (code === 'USD') return FX ? usdRange(a, b) : null;
       var p = code === 'TWD' ? 'NT$' : (code === 'CNY' ? '¥' : '₩');
       var rate = code === 'KRW' ? 1 : (FX ? FX[code] : null);
       if (!rate) return null;
@@ -253,13 +273,13 @@
       return s1 === s2 ? p + s1 : p + s1 + ' – ' + p + s2;
     }
     if (outEl) {
-      var code = (FX && (cur === 'TWD' || cur === 'CNY')) ? cur : 'KRW';
+      var code = (FX && (cur === 'TWD' || cur === 'CNY' || cur === 'USD')) ? cur : 'KRW';
       outEl.textContent = money(lo, hi, code) || money(lo, hi, 'KRW');
     }
     if (fxEl) {
       if (FX && cur === 'KRW') {
         fxEl.hidden = false;
-        fxEl.textContent = '≈ ' + money(lo, hi, 'TWD') + ' · ≈ ' + money(lo, hi, 'CNY');
+        fxEl.textContent = '≈ ' + money(lo, hi, 'TWD') + ' · ≈ ' + money(lo, hi, 'CNY') + ' · ≈ ' + money(lo, hi, 'USD');
       } else if (FX) {
         fxEl.hidden = false;
         fxEl.textContent = '≈ ' + money(lo, hi, 'KRW');
