@@ -1,5 +1,5 @@
-/* WITHMATE KOREA — /concierge/ page (2027-01-02)
-   Sits on top of /assets/platform.css v4 (same tokens, header, footer, buttons). */
+/* WITHMATE KOREA — /concierge/ page (2027-01-02, v3.4)
+   Sits on top of /assets/platform.css v7 (same tokens, header, footer, buttons). */
 
 /* ---------- hero ---------- */
 .cnc-hero .hero-bg{opacity:.4}
@@ -34,6 +34,14 @@
 .cnc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 .cnc-card{display:flex;flex-direction:column;gap:10px;min-width:0;padding:20px 18px 16px;border:1px solid var(--line2);border-radius:var(--radius);background:linear-gradient(180deg,#151A21 0%,#10131A 100%);scroll-margin-top:72px}
 .cnc-card-wide{grid-column:1 / -1}
+/* v3.4: service card image — 16:9, edge-to-edge top with a soft dark scrim at the bottom */
+.cnc-card-media{position:relative;display:block;margin:-20px -18px 0;border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;overflow:hidden;aspect-ratio:16/9;background:#0B0D10}
+.cnc-card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.cnc-card-media::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(11,13,16,0) 0%,rgba(11,13,16,.62) 100%);pointer-events:none}
+/* v3.4: "request this service" button on each service card (pre-selects the form option + scrolls to the form) */
+.cnc-req-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;align-self:flex-start;min-height:36px;padding:0 14px;margin:2px 0 5px;border:1px solid var(--gold);border-radius:999px;background:rgba(201,169,110,.12);color:var(--gold-soft);font-size:12px;font-weight:700;letter-spacing:.01em;line-height:1;text-decoration:none;white-space:nowrap;transition:background .18s,border-color .18s,color .18s}
+.cnc-req-btn:hover,.cnc-req-btn:focus-visible{background:rgba(201,169,110,.22)}
+.cnc-req-btn.is-picked{background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);border-color:transparent;color:#15110A}
 .cnc-card-top{display:flex;align-items:center;gap:8px}
 .cnc-num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);color:var(--gold-soft);font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;flex:0 0 auto}
 .cnc-tag{padding:3px 9px;border-radius:999px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-soft);border:1px solid var(--line);background:rgba(201,169,110,.08)}
@@ -129,6 +137,24 @@ a.cnc-ch:hover{border-color:var(--gold);background:rgba(201,169,110,.09)}
 .cnc-cta-main p{margin:8px 0 0;font-size:13px;line-height:1.65;color:var(--sub);overflow-wrap:anywhere}
 .cnc-cta-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .cnc-cta-btns .btn{white-space:normal}
+/* v3.4: request form (Google Form backend) with 3-step line above and secondary quick links below */
+#request{scroll-margin-top:72px}
+.cnc-cta .cnc-cta-inner{margin-bottom:18px}
+.cnc-steps-line{margin:0 0 10px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(201,169,110,.08);font-size:12.5px;font-weight:600;line-height:1.6;color:var(--gold-soft);overflow-wrap:anywhere}
+.cnc-form{padding:20px 18px 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#151A21 0%,#10131A 100%)}
+.cnc-form-title{margin:0 0 14px;font-size:18px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.cnc-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+.cnc-form-foot{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:14px}
+.cnc-form-foot button[type="submit"]{flex:0 0 auto;min-height:46px;padding:0 24px;border:0;border-radius:999px;background:linear-gradient(135deg,#DDC08A 0%,#B9975A 100%);color:#15110A;font-weight:800;font-size:14px;cursor:pointer}
+.cnc-form-foot button[disabled]{opacity:.6;cursor:default}
+.cnc-form-msg{flex:1 1 100%;margin:0;font-size:12.5px;line-height:1.5;color:var(--gold-soft)}
+.cnc-form-msg.is-err{color:var(--danger)}
+.cnc-form-msg:empty{display:none}
+.cnc-quick{align-items:center;gap:8px 10px}
+.cnc-quick-label{margin-right:4px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.cnc-quick .btn{min-height:38px;padding:7px 15px;font-size:12px;font-weight:700}
+.cnc-quick .btn-gold{background:rgba(201,169,110,.14);color:var(--gold-soft);box-shadow:none;border:1px solid var(--line)}
+.cnc-quick .btn-gold:hover{background:rgba(201,169,110,.22)}
 
 /* ---------- responsive ---------- */
 @media (max-width:980px){
@@ -138,6 +164,8 @@ a.cnc-ch:hover{border-color:var(--gold);background:rgba(201,169,110,.09)}
 @media (max-width:900px){
   .cnc-grid{grid-template-columns:minmax(0,1fr)}
   .cnc-legal-box ul{grid-template-columns:minmax(0,1fr)}
+  /* platform.css v7 moves .m-con in on phones; this page has no pill, so the language button keeps the right side */
+  .lang{margin-left:auto}
 }
 @media (max-width:860px) and (min-width:401px){
   .nav a{padding:8px 8px;font-size:12.5px}
@@ -158,4 +186,9 @@ a.cnc-ch:hover{border-color:var(--gold);background:rgba(201,169,110,.09)}
   .cnc-faq summary{font-size:13px;padding:12px 13px}
   .cnc-faq-a{padding:0 13px 12px 34px}
   .cnc-trust .gbadge{width:100%;justify-content:center}
+  .cnc-card-media{margin:-16px -14px 0;border-radius:15px 15px 0 0}
+  .cnc-form{padding:16px 14px 14px}
+  .cnc-form-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .cnc-form-foot button[type="submit"]{width:100%}
+  .cnc-quick .btn{flex:1 1 auto}
 }

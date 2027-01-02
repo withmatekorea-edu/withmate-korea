@@ -146,6 +146,10 @@ html[lang="ko"] .sec h2{word-break:keep-all}
 .fcard{display:flex;flex-direction:column;gap:9px;min-width:0;padding:18px 18px 16px;border:1px solid var(--line2);border-radius:var(--radius);background:linear-gradient(180deg,#151A21 0%,#10131A 100%);position:relative;transition:border-color .2s,transform .2s}
 .fcard:hover{border-color:var(--line)}
 .fcard[data-cat="compare"]{border-color:var(--line);background:linear-gradient(150deg,#181D25 0%,#11151C 62%,#14150F 100%)}
+/* v3.4: card header image — 16:9, edge-to-edge at the card top with a soft dark scrim */
+.fcard-media{position:relative;display:block;margin:-18px -18px 0;border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;overflow:hidden;aspect-ratio:16/9;background:#0B0D10}
+.fcard-media img{display:block;width:100%;height:100%;object-fit:cover}
+.fcard-media::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(11,13,16,0) 0%,rgba(11,13,16,.62) 100%);pointer-events:none}
 .fcard-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px}
 .badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.03em;white-space:nowrap;border:1px solid}
 .badge-news{color:var(--gold-soft);border-color:rgba(201,169,110,.5);background:rgba(201,169,110,.10)}
@@ -427,6 +431,7 @@ html[data-fx="0"] .cur-toggle,html[data-fx="0"] .cur-toggle-note{display:none!im
   .quick-label{font-size:11px}
   .sec{padding:32px 0}
   .fcard{padding:16px 14px 14px;border-radius:16px}
+  .fcard-media{margin:-16px -14px 0;border-radius:15px 15px 0 0}
   .fcard-title{font-size:15.5px}
   .ask-form{padding:16px 14px 14px}
   .ask-grid{grid-template-columns:minmax(0,1fr);gap:10px}

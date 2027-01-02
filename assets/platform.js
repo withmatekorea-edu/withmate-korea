@@ -1,7 +1,8 @@
-/* WITHMATE KOREA — platform v3.3 (2027-01-02)
+/* WITHMATE KOREA — platform v3.4 (2027-01-02)
    header lang menu + mobile nav · live strip (Seoul weather + today's rate CNY/TWD/USD)
    · feed tabs + integrated search · D-day badges · KRW/TWD/CNY/USD currency & live ≈ notes
-   · compare calculators · news.json renderer · email alert (Google Form) · Q&A (Google Form + qna.json) */
+   · compare calculators · news.json renderer · email alert (Google Form) · Q&A (Google Form + qna.json)
+   · /concierge/ request form (Google Form) + service-card pre-select */
 (function () {
   'use strict';
 
@@ -662,6 +663,73 @@
         askMsg.textContent = I18N.qnaErr || 'Could not send. Please try again.';
       }).then(function () {
         if (askBtn) askBtn.disabled = false;
+      });
+    });
+  }
+
+  /* ---------- v3.4: Local Help (/concierge/) request form — Google Form backend ---------- */
+  var CNC_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfBT4LJQlxeB7wmO4k6MF_IHqrv38rrTfkVIm_aB2OXAIuODQ/formResponse';
+  var CNC_ENTRY = { service: 'entry.52852324', date: 'entry.1822143', message: 'entry.1888474732', email: 'entry.224972671', messenger: 'entry.57991531' };
+  var cncForm = document.getElementById('cncForm');
+  if (cncForm) {
+    var cncMsg = document.getElementById('cncMsg');
+    var cncBtn = cncForm.querySelector('button[type="submit"]');
+    function cncErr(id, msg) {
+      var p = document.getElementById('cnc-err-' + id);
+      var wrap = cncForm.querySelector('[data-field="' + id + '"]');
+      if (p) p.textContent = msg || '';
+      if (wrap) wrap.classList.toggle('is-invalid', !!msg);
+      return !msg;
+    }
+    cncForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var svc = cncForm.elements.service ? cncForm.elements.service.value : '';
+      var date = cncForm.elements.date ? cncForm.elements.date.value.trim() : '';
+      var message = cncForm.elements.message.value.trim();
+      var email = cncForm.elements.email.value.trim();
+      var messenger = cncForm.elements.messenger ? cncForm.elements.messenger.value.trim() : '';
+      var ok = true;
+      ok = cncErr('message', message.length < 5 ? (I18N.cncErrMsg || 'Please describe your request (5+ characters).') : (message.length > 1000 ? (I18N.cncErrMsg || 'Please shorten.') : '')) && ok;
+      ok = cncErr('email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? (I18N.cncErrEmail || 'Please check the email address.') : '') && ok;
+      if (!ok) {
+        cncMsg.className = 'cnc-form-msg is-err';
+        cncMsg.textContent = I18N.cncErrForm || 'Please check the highlighted fields.';
+        return;
+      }
+      cncMsg.className = 'cnc-form-msg';
+      cncMsg.textContent = I18N.sending || 'Sending…';
+      if (cncBtn) cncBtn.disabled = true;
+      var payload = {};
+      if (svc) payload[CNC_ENTRY.service] = svc;
+      if (date) payload[CNC_ENTRY.date] = date;
+      payload[CNC_ENTRY.message] = message;
+      payload[CNC_ENTRY.email] = email;
+      if (messenger) payload[CNC_ENTRY.messenger] = messenger;
+      postForm(CNC_URL, payload).then(function () {
+        cncMsg.className = 'cnc-form-msg';
+        cncMsg.textContent = I18N.cncOk || 'Received. We will reply to your email within 24 hours (business hours).';
+        cncForm.reset();
+        Array.prototype.forEach.call(document.querySelectorAll('[data-svc-pick].is-picked'), function (x) { x.classList.remove('is-picked'); });
+      }).catch(function () {
+        cncMsg.className = 'cnc-form-msg is-err';
+        cncMsg.textContent = I18N.cncErr || 'Could not send. Please try again.';
+      }).then(function () {
+        if (cncBtn) cncBtn.disabled = false;
+      });
+    });
+    /* service card button → pre-select the option, scroll to the form and focus the message box */
+    Array.prototype.forEach.call(document.querySelectorAll('[data-svc-pick]'), function (b) {
+      b.addEventListener('click', function (e) {
+        var sel = cncForm.elements.service;
+        if (!sel) return;
+        e.preventDefault();
+        sel.value = b.getAttribute('data-svc-pick');
+        Array.prototype.forEach.call(document.querySelectorAll('[data-svc-pick].is-picked'), function (x) { x.classList.remove('is-picked'); });
+        b.classList.add('is-picked');
+        var wrapEl = document.getElementById('request');
+        if (wrapEl && wrapEl.scrollIntoView) wrapEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { history.replaceState(null, '', '#request'); } catch (err) {}
+        setTimeout(function () { var t = cncForm.elements.message; if (t) t.focus({ preventScroll: true }); }, 600);
       });
     });
   }
