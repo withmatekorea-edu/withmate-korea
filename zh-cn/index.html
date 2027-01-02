@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://open.er-api.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/platform.css?v=3">
+<link rel="stylesheet" href="/assets/platform.css?v=4">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://withmatekorea.com/#org", "name": "WITHMATE KOREA", "alternateName": "위드메이트 코리아", "url": "https://withmatekorea.com/", "logo": "https://withmatekorea.com/logo.png", "email": "withmate.korea@gmail.com", "sameAs": ["https://www.instagram.com/withmate__korea/"], "identifier": "585-66-00773", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "10", "bestRating": "5"}}, {"@type": "WebSite", "@id": "https://withmatekorea.com/#site", "url": "https://withmatekorea.com/", "name": "WITHMATE KOREA", "inLanguage": ["zh-Hant", "zh-Hans", "en", "ko"], "publisher": {"@id": "https://withmatekorea.com/#org"}}, {"@type": "WebPage", "@id": "https://withmatekorea.com/zh-cn/#webpage", "url": "https://withmatekorea.com/zh-cn/", "name": "WITHMATE KOREA — 来韩国前必看的情报・真实比价站", "description": "韩国入境速报、购物优惠、潮流快闪、透明价格比较（色彩鉴定·证件照·美发）与免费问答。公开价目附确认日期与出处。", "inLanguage": "zh-Hans", "isPartOf": {"@id": "https://withmatekorea.com/#site"}, "about": {"@id": "https://withmatekorea.com/#org"}}]}</script>
 <script type="application/json" id="wm-i18n">{"alertOk": "已收到订阅。有变动时会发到这个邮箱。", "alertErr": "发送失败，请再试一次。", "alertEmailErr": "请输入正确的 Email。", "sending": "发送中…", "qnaOk": "问题已提交。24 小时内确认后整理。", "qnaErr": "发送失败，请再试一次。", "askErrNick": "请输入昵称（2 个字以上）。", "askErrCat": "请选择分类。", "askErrQ": "请输入至少 10 个字的问题。", "askErrForm": "请检查标出的字段。", "dday": "D-{n}", "ended": "已结束", "searchCount": "{n} 条结果 · “{q}”", "noResult": "找不到符合“{q}”的结果。", "qnaEmpty": "欢迎留下第一个问题 — 24 小时内确认后为你整理。", "qnaEmptyCat": "这个分类还没有问题。", "details": "查看详情", "source": "出处", "more": "官方公告", "srcDate": "原始公告", "checked": "页面确认日", "updated": "2027-01-02", "cats": {"all": "全部", "visa": "入境·签证", "beauty": "美妆·美发", "photo": "证件照·色彩鉴定", "transport": "交通·寄存", "living": "生活·其他"}}</script>
 </head>
@@ -105,7 +105,14 @@
           <h2>今天更新的韩国情报</h2>
           <p class="sec-sub">官方公告、真实价格、免费福利与季节活动 — 全部附出处与更新日。</p>
         </header>
+        <div class="feed-tools">
+        <div class="cur-toggle cur-toggle-mini" role="group" aria-label="货币">
+          <button type="button" data-cur="KRW" class="on" aria-pressed="true">KRW</button>
+          <button type="button" data-cur="TWD" aria-pressed="false">TWD</button>
+          <button type="button" data-cur="CNY" aria-pressed="false">CNY</button>
+        </div>
         <span class="updated"><i class="dot" aria-hidden="true"></i>更新日 <b id="feedUpdated">2027-01-02</b></span>
+        </div>
       </div>
       <div class="tabs" id="feedTabs" role="tablist" aria-label="今天更新的韩国情报">
 <button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">全部</button>
@@ -121,16 +128,16 @@
 <h3 class="fcard-title">色彩鉴定（Personal Color）</h3>
 <p class="fhook">弘大 <span class="krw" data-krw="60000">₩60,000</span> vs 狎鸥亭 <span class="krw" data-krw="154000">₩154,000</span> · 最高 2.6 倍</p>
 <p class="fxnote" data-fxnote="60000" hidden></p>
-<p class="concl">5 间工作室公开价目比较 — 英语·翻译 <span class="krw" data-krw="60000">₩60,000</span>–120,000</p>
-<ul class="fbullets"><li>1:1 基本（韩语）<span class="krw" data-krw="49000">₩49,000</span>–154,000 · 英语·翻译 <span class="krw" data-krw="60000">₩60,000</span>–120,000</li><li>预约制 · 素颜前往 · 部分工作室英语不加价</li></ul>
+<p class="concl">5 间工作室公开价目比较 — 英语·翻译 <span class="krw krw-rng" data-krw-min="60000" data-krw-max="120000" data-krw-raw="₩60,000–120,000">₩60,000–120,000</span></p>
+<ul class="fbullets"><li>1:1 基本（韩语）<span class="krw krw-rng" data-krw-min="49000" data-krw-max="154000" data-krw-raw="₩49,000–154,000">₩49,000–154,000</span> · 英语·翻译 <span class="krw krw-rng" data-krw-min="60000" data-krw-max="120000" data-krw-raw="₩60,000–120,000">₩60,000–120,000</span></li><li>预约制 · 素颜前往 · 部分工作室英语不加价</li></ul>
 <dl class="frows">
-<div class="frow"><dt>1:1 基本（韩语）</dt><dd><span class="krw" data-krw="49000">₩49,000</span>–154,000</dd></div>
-<div class="frow"><dt>英语·翻译</dt><dd><span class="krw" data-krw="60000">₩60,000</span>–120,000</dd></div>
+<div class="frow"><dt>1:1 基本（韩语）</dt><dd><span class="krw krw-rng" data-krw-min="49000" data-krw-max="154000" data-krw-raw="₩49,000–154,000">₩49,000–154,000</span></dd></div>
+<div class="frow"><dt>英语·翻译</dt><dd><span class="krw krw-rng" data-krw-min="60000" data-krw-max="120000" data-krw-raw="₩60,000–120,000">₩60,000–120,000</span></dd></div>
 <div class="frow"><dt>起价 圣水·弘大·江南</dt><dd><span class="krw" data-krw="49000">₩49,000</span> / <span class="krw" data-krw="60000">₩60,000</span> / <span class="krw" data-krw="110000">₩110,000</span></dd></div>
 </dl>
 <details class="fdetails"><summary>查看详情</summary>
-<p>公开起价为圣水 <span class="krw" data-krw="49000">₩49,000</span>~、弘大 <span class="krw" data-krw="60000">₩60,000</span>~、江南 <span class="krw" data-krw="110000">₩110,000</span>~，部分工作室英语不加价。预约制，当天请素颜。详细 5 间工作室比较表（含出处·基准日）请看 /compare/。</p>
-<p class="fsrc"><span>出处: Seoulpin(2026-12-23 再确认) · Seoul Window(2026-12-27) · MAKEDOL(2027-01-02)</span><a href="https://seoulpin.com/ko/k-beauty/personal-color-analysis-seoul/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12-23 ~ 2027-01-02 · 页面确认日 2027-01-02</span></p>
+<p>公开起价为圣水 <span class="krw" data-krw="49000">₩49,000</span>~、弘大 <span class="krw" data-krw="60000">₩60,000</span>~、江南 <span class="krw" data-krw="110000">₩110,000</span>~，部分工作室英语不加价。预约制，当天请素颜。详细 5 间工作室比较表（含出处·基准日）请点下方「查看详细比较表」。</p>
+<p class="fsrc"><span>出处: Seoulpin(2026-12-23 再确认) · Seoul Window(2026-12-27) · MAKEDOL(2027-01-02)</span><a href="https://seoulpin.com/ko/k-beauty/personal-color-analysis-seoul/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-12-23</span> ~ <span class="nw">2027-01-02</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details>
 <a class="flink" href="/zh-cn/compare/#personal-color">查看详细比较表 →</a>
 </article>
@@ -140,33 +147,33 @@
 <p class="fhook">证件照 <span class="krw" data-krw="33000">₩33,000</span> vs 写真 <span class="krw" data-krw="120000">₩120,000</span> · 最高 3.6 倍</p>
 <p class="fxnote" data-fxnote="33000" hidden></p>
 <p class="concl">5 间实际店家 — 先看“原档·加选·妆发”是否另计</p>
-<ul class="fbullets"><li>证件照·护照 <span class="krw" data-krw="33000">₩33,000</span>–65,000 · 写真 <span class="krw" data-krw="50000">₩50,000</span>–120,000</li><li>妆发套餐 <span class="krw" data-krw="90000">₩90,000</span>–160,000 · 原档·加选多为另计</li></ul>
+<ul class="fbullets"><li>证件照·护照 <span class="krw krw-rng" data-krw-min="33000" data-krw-max="65000" data-krw-raw="₩33,000–65,000">₩33,000–65,000</span> · 写真 <span class="krw krw-rng" data-krw-min="50000" data-krw-max="120000" data-krw-raw="₩50,000–120,000">₩50,000–120,000</span></li><li>妆发套餐 <span class="krw krw-rng" data-krw-min="90000" data-krw-max="160000" data-krw-raw="₩90,000–160,000">₩90,000–160,000</span> · 原档·加选多为另计</li></ul>
 <dl class="frows">
-<div class="frow"><dt>证件照·护照</dt><dd><span class="krw" data-krw="33000">₩33,000</span>–65,000</dd></div>
-<div class="frow"><dt>写真（Profile）</dt><dd><span class="krw" data-krw="50000">₩50,000</span>–120,000</dd></div>
-<div class="frow"><dt>妆发套餐</dt><dd><span class="krw" data-krw="90000">₩90,000</span>–160,000</dd></div>
+<div class="frow"><dt>证件照·护照</dt><dd><span class="krw krw-rng" data-krw-min="33000" data-krw-max="65000" data-krw-raw="₩33,000–65,000">₩33,000–65,000</span></dd></div>
+<div class="frow"><dt>写真（Profile）</dt><dd><span class="krw krw-rng" data-krw-min="50000" data-krw-max="120000" data-krw-raw="₩50,000–120,000">₩50,000–120,000</span></dd></div>
+<div class="frow"><dt>妆发套餐</dt><dd><span class="krw krw-rng" data-krw-min="90000" data-krw-max="160000" data-krw-raw="₩90,000–160,000">₩90,000–160,000</span></dd></div>
 </dl>
 <details class="fdetails"><summary>查看详情</summary>
-<p>护照·签证用照片请先说明“按规格、不修图”。多数店家采预约制，建议出发前先订位。详细 5 间店家价格·追加费·营业时间请看 /compare/。</p>
-<p class="fsrc"><span>出处: 우리동네사진관 홍대 · 아나나사진관 성수 · 수상한사진관 홍대 · 스튜디오피플 · 토담쓰담 公开价目表(2027-01-02 确认)</span><a href="https://ananaphotostudio.com/ko/prices" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2024-06 ~ 2027-01-02 · 页面确认日 2027-01-02</span></p>
+<p>护照·签证用照片请先说明“按规格、不修图”。多数店家采预约制，建议出发前先订位。详细 5 间店家价格·追加费·营业时间请点下方「查看详细比较表」。</p>
+<p class="fsrc"><span>出处: 우리동네사진관 홍대 · 아나나사진관 성수 · 수상한사진관 홍대 · 스튜디오피플 · 토담쓰담 公开价目表(2027-01-02 确认)</span><a href="https://ananaphotostudio.com/ko/prices" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2024-06 ~ <span class="nw">2027-01-02</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details>
 <a class="flink" href="/zh-cn/compare/#photo-studio">查看详细比较表 →</a>
 </article>
-<article class="fcard" data-cat="compare" data-cmp-id="cmp-hair-salon" data-search="美发沙龙 剪·染·烫公开价目 — 发长·指定设计师另计 圣水剪发 ₩35,000 vs 清潭剪发 ₩130,000 · 最高 3.7 倍 剪发 ₩35,000–55,000（弘大·圣水）vs ₩55,000–130,000（清潭·江南） 发长·发量·指定院长另计 — 附加费计算器在 /compare/ hair salon cut colour perm 미용실 커트 염색 펌 美发 剪发 染发 烫发">
+<article class="fcard" data-cat="compare" data-cmp-id="cmp-hair-salon" data-search="美发沙龙 剪·染·烫公开价目 — 发长·指定设计师另计 圣水剪发 ₩35,000 vs 清潭剪发 ₩130,000 · 最高 3.7 倍 剪发 ₩35,000–55,000（弘大·圣水）vs ₩55,000–130,000（清潭·江南） 发长·发量·指定院长另计 — 附加费试算请看下方比较表 hair salon cut colour perm 미용실 커트 염색 펌 美发 剪发 染发 烫发">
 <div class="fcard-top"><span class="badge badge-compare">价格比较</span><span class="fdate">2027-01-02</span></div>
 <h3 class="fcard-title">美发沙龙</h3>
 <p class="fhook">圣水剪发 <span class="krw" data-krw="35000">₩35,000</span> vs 清潭剪发 <span class="krw" data-krw="130000">₩130,000</span> · 最高 3.7 倍</p>
 <p class="fxnote" data-fxnote="35000" hidden></p>
 <p class="concl">剪·染·烫公开价目 — 发长·指定设计师另计</p>
-<ul class="fbullets"><li>剪发 <span class="krw" data-krw="35000">₩35,000</span>–55,000（弘大·圣水）vs <span class="krw" data-krw="55000">₩55,000</span>–130,000（清潭·江南）</li><li>发长·发量·指定院长另计 — 附加费计算器在 /compare/</li></ul>
+<ul class="fbullets"><li>剪发 <span class="krw krw-rng" data-krw-min="35000" data-krw-max="55000" data-krw-raw="₩35,000–55,000">₩35,000–55,000</span>（弘大·圣水）vs <span class="krw krw-rng" data-krw-min="55000" data-krw-max="130000" data-krw-raw="₩55,000–130,000">₩55,000–130,000</span>（清潭·江南）</li><li>发长·发量·指定院长另计 — 附加费试算请看下方比较表</li></ul>
 <div class="frows">
-<div class="hair-row"><span class="hair-name">剪发</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw" data-krw="35000">₩35,000</span>–55,000</b></span><span><small>清潭·江南</small><b><span class="krw" data-krw="55000">₩55,000</span>–130,000</b></span></div></div>
-<div class="hair-row"><span class="hair-name">染发（基本色·不漂）</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw" data-krw="90000">₩90,000</span>–180,000</b></span><span><small>清潭·江南</small><b><span class="krw" data-krw="100000">₩100,000</span>–280,000</b></span></div></div>
-<div class="hair-row"><span class="hair-name">烫发（一般烫·冷烫）</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw" data-krw="140000">₩140,000</span>–220,000</b></span><span><small>清潭·江南</small><b><span class="krw" data-krw="270000">₩270,000</span>–490,000</b></span></div></div>
+<div class="hair-row"><span class="hair-name">剪发</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw krw-rng" data-krw-min="35000" data-krw-max="55000" data-krw-raw="₩35,000–55,000">₩35,000–55,000</span></b></span><span><small>清潭·江南</small><b><span class="krw krw-rng" data-krw-min="55000" data-krw-max="130000" data-krw-raw="₩55,000–130,000">₩55,000–130,000</span></b></span></div></div>
+<div class="hair-row"><span class="hair-name">染发（基本色·不漂）</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw krw-rng" data-krw-min="90000" data-krw-max="180000" data-krw-raw="₩90,000–180,000">₩90,000–180,000</span></b></span><span><small>清潭·江南</small><b><span class="krw krw-rng" data-krw-min="100000" data-krw-max="280000" data-krw-raw="₩100,000–280,000">₩100,000–280,000</span></b></span></div></div>
+<div class="hair-row"><span class="hair-name">烫发（一般烫·冷烫）</span><div class="hair-vals"><span><small>弘大·圣水</small><b><span class="krw krw-rng" data-krw-min="140000" data-krw-max="220000" data-krw-raw="₩140,000–220,000">₩140,000–220,000</span></b></span><span><small>清潭·江南</small><b><span class="krw krw-rng" data-krw-min="270000" data-krw-max="490000" data-krw-raw="₩270,000–490,000">₩270,000–490,000</span></b></span></div></div>
 </div>
 <details class="fdetails"><summary>查看详情</summary>
-<p>发长加价（中 +<span class="krw" data-krw="20000">₩20,000</span>·长 +<span class="krw" data-krw="40000">₩40,000</span>）与指定院长可能另外收费。2026.6 韩国消费者院首尔剪发平均：男 <span class="krw" data-krw="13231">₩13,231</span>·女 <span class="krw" data-krw="24462">₩24,462</span>。5 间沙龙详细比较表与追加费计算器请看 /compare/。</p>
-<p class="fsrc"><span>出处: 各沙龙公开价目表 · 韩国消费者院参加价格(2027-01-02 确认)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-06 ~ 2026-12-26 · 页面确认日 2027-01-02</span></p>
+<p>发长加价（中 +<span class="krw" data-krw="20000">₩20,000</span>·长 +<span class="krw" data-krw="40000">₩40,000</span>）与指定院长可能另外收费。2026.6 韩国消费者院首尔剪发平均：男 <span class="krw" data-krw="13231">₩13,231</span>·女 <span class="krw" data-krw="24462">₩24,462</span>。5 间沙龙详细比较表与追加费试算请点下方「查看详细比较表」。</p>
+<p class="fsrc"><span>出处: 各沙龙公开价目表 · 韩国消费者院参加价格(2027-01-02 确认)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-06 ~ <span class="nw">2026-12-26</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details>
 <a class="flink" href="/zh-cn/compare/#hair-salon">查看详细比较表 →</a>
 </article>
@@ -177,7 +184,7 @@
 <ul class="fbullets"><li>维护延长至 2027-01-25（韩国时间）— 维护期间电子版无法提交</li><li>机上或入境审查前领取免费纸质卡；先截图第一晚住宿的英文名称·地址·电话</li><li>持有效 K-ETA、SES 自动通关或韩国居留证者免填</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>原定 1/6 恢复，官方公告再延 19 天至 1/25（韩国时间）。维护期间电子版无法填写，请在机上或入境审查前领取免费纸质卡。持有效 K-ETA、已完成 SES 自动通关或持韩国居留证者免填；台湾·香港·澳门的 K-ETA 免申请延长至 2027-12-31，但「免申请」不等于持有有效 K-ETA，维护期间仍要填纸质卡。出发前先截图第一晚住宿的英文名称、地址与电话，并带一支笔。</p>
-<p class="fsrc"><span>出处: e-Arrival Card 官方公告（2027-01-01 确认）</span><a href="https://www.e-arrivalcard.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2027-01-01 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: e-Arrival Card 官方公告（2027-01-01 确认）</span><a href="https://www.e-arrivalcard.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2027-01-01</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="news" data-news="1" data-news-id="visa-go-kr-grant-notice" data-search="visa.go.kr《签证签发确认书》下载不了？3 个解法与官网现状 签证签发确认书下载受阻 → 3 个解法 2026-12-14 未授权访问后改为会员制 — 签证本身没有失效 ① 向原递交的使领馆·kvac 询问 ② 邮箱·相册·下载夹找已收到的 pdf ③ 出发前备好打印件 自称出入境机关、要求点链接或给个人信息的电话·短信不要理 签证 visa grant notice visa.go.kr kvac immigration 사증발급확인서 签证 簽證 签证发放确认书">
 <div class="fcard-top"><span class="badge badge-news">签证</span><span class="fdate">2027-01-02</span></div>
@@ -186,16 +193,16 @@
 <ul class="fbullets"><li>2026-12-14 未授权访问后改为会员制 — 签证本身没有失效</li><li>① 向原递交的使领馆·KVAC 询问 ② 邮箱·相册·下载夹找已收到的 PDF ③ 出发前备好打印件</li><li>自称出入境机关、要求点链接或给个人信息的电话·短信不要理</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>2026-12-14 官网遭外部未经授权访问后，visa.go.kr 改为会员制并限制非会员查询进度与打印《签证签发确认书》（12-22 会员制公告、12-23 个人信息泄露确认、12-31 电子表格 e-Form 使用限制）。签证本身没有失效。解法：① 联系原递交的外交机构或签证申请中心（KVAC）补发、查询；② 找申请时的 E-mail、手机相册、下载文件夹，已下载的 PDF 仍可打印；③ 出发前备好确认书打印件、护照与笔。个人会员注册按公告原预计 12 月底开放，是否已开放请以官网公告为准；自称出入境机关、要求点链接或给个人信息的电话与短信一律不要理。</p>
-<p class="fsrc"><span>出处: visa.go.kr 公告·韩国法务部 서울출입국·외국인청（2027-01-02 确认）</span><a href="https://www.visa.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2027-01-02 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: visa.go.kr 公告·韩国法务部 서울출입국·외국인청（2027-01-02 确认）</span><a href="https://www.visa.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2027-01-02</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="news" data-news="1" data-news-id="airport-transport-luggage-2027" data-search="仁川·金浦机场交通与行李寄存：费用与附加费注意事项 机场交通·行李寄存费用一次看 + 附加费注意 arex 直达 ₩13,000（不能用 t-money）·普通列车 ₩4,750–5,350·机场大巴 ₩16,000–18,000 气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +₩100 行李寄存：仁川 t1 짐캐리·t2 한진택배 24h ₩5,000–10,000·地铁 또타라커 4h ₩2,200–4,400 交通 airport arex bus luggage storage t-money climate card 공항 짐보관 机场 行李 寄放 寄物">
 <div class="fcard-top"><span class="badge badge-news">交通</span><span class="fdate">2027-01-02</span></div>
 <h3 class="fcard-title">仁川·金浦机场交通与行李寄存：费用与附加费注意事项</h3>
 <p class="concl">机场交通·行李寄存费用一次看 + 附加费注意</p>
-<ul class="fbullets"><li>AREX 直达 <span class="krw" data-krw="13000">₩13,000</span>（不能用 T-money）·普通列车 <span class="krw" data-krw="4750">₩4,750</span>–5,350·机场大巴 <span class="krw" data-krw="16000">₩16,000</span>–18,000</li><li>气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +<span class="krw" data-krw="100">₩100</span></li><li>行李寄存：仁川 T1 짐캐리·T2 한진택배 24h <span class="krw" data-krw="5000">₩5,000</span>–10,000·地铁 또타라커 4h <span class="krw" data-krw="2200">₩2,200</span>–4,400</li></ul>
+<ul class="fbullets"><li>AREX 直达 <span class="krw" data-krw="13000">₩13,000</span>（不能用 T-money）·普通列车 <span class="krw krw-rng" data-krw-min="4750" data-krw-max="5350" data-krw-raw="₩4,750–5,350">₩4,750–5,350</span>·机场大巴 <span class="krw krw-rng" data-krw-min="16000" data-krw-max="18000" data-krw-raw="₩16,000–18,000">₩16,000–18,000</span></li><li>气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +<span class="krw" data-krw="100">₩100</span></li><li>行李寄存：仁川 T1 짐캐리·T2 한진택배 24h <span class="krw krw-rng" data-krw-min="5000" data-krw-max="10000" data-krw-raw="₩5,000–10,000">₩5,000–10,000</span>·地铁 또타라커 4h <span class="krw krw-rng" data-krw-min="2200" data-krw-max="4400" data-krw-raw="₩2,200–4,400">₩2,200–4,400</span></li></ul>
 <details class="fdetails"><summary>查看详情</summary>
-<p>AREX 直达列车 <span class="krw" data-krw="13000">₩13,000</span>（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 <span class="krw" data-krw="4750">₩4,750</span>·T2 <span class="krw" data-krw="5350">₩5,350</span>（弘大·孔德 <span class="krw" data-krw="4650">₩4,650</span>，一次性交通卡 +<span class="krw" data-krw="100">₩100</span>）；机场大巴一般 <span class="krw" data-krw="17000">₩17,000</span>·KAL <span class="krw" data-krw="18000">₩18,000</span>·经金浦机场 6003·6014 <span class="krw" data-krw="16000">₩16,000</span>，深夜有 N6000·N6002·N6701·N6703。附加费注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 <span class="krw" data-krw="100">₩100</span>（押金 <span class="krw" data-krw="500">₩500</span> 可退）。行李寄存：仁川 T1「짐캐리」24 小时 <span class="krw" data-krw="5000">₩5,000</span>–10,000（按最长边）·T2「한진택배」24 小时 <span class="krw" data-krw="5000">₩5,000</span>–10,000（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 <span class="krw" data-krw="2200">₩2,200</span>–4,400，超时每小时加收。</p>
-<p class="fsrc"><span>出处: AREX·인천국제공항·서울교통공사 官方公告（2026.12 确认）</span><a href="https://www.arex.or.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12 · 页面确认日 2027-01-02</span></p>
+<p>AREX 直达列车 <span class="krw" data-krw="13000">₩13,000</span>（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 <span class="krw" data-krw="4750">₩4,750</span>·T2 <span class="krw" data-krw="5350">₩5,350</span>（弘大·孔德 <span class="krw" data-krw="4650">₩4,650</span>，一次性交通卡 +<span class="krw" data-krw="100">₩100</span>）；机场大巴一般 <span class="krw" data-krw="17000">₩17,000</span>·KAL <span class="krw" data-krw="18000">₩18,000</span>·经金浦机场 6003·6014 <span class="krw" data-krw="16000">₩16,000</span>，深夜有 N6000·N6002·N6701·N6703。附加费注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 <span class="krw" data-krw="100">₩100</span>（押金 <span class="krw" data-krw="500">₩500</span> 可退）。行李寄存：仁川 T1「짐캐리」24 小时 <span class="krw krw-rng" data-krw-min="5000" data-krw-max="10000" data-krw-raw="₩5,000–10,000">₩5,000–10,000</span>（按最长边）·T2「한진택배」24 小时 <span class="krw krw-rng" data-krw-min="5000" data-krw-max="10000" data-krw-raw="₩5,000–10,000">₩5,000–10,000</span>（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 <span class="krw krw-rng" data-krw-min="2200" data-krw-max="4400" data-krw-raw="₩2,200–4,400">₩2,200–4,400</span>，超时每小时加收。</p>
+<p class="fsrc"><span>出处: AREX·인천국제공항·서울교통공사 官方公告（2026.12 确认）</span><a href="https://www.arex.or.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12 · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="shop" data-card-id="tax-refund-guide" data-search="退税（即时退税）怎么用 — ₩15,000 以上就能退 ₩15,000 以上就能退 — 带护照，确认即时退税店家 1 次购买 ₩15,000 以上 即时退税：单笔未满 ₩1,000,000·合计 ₩5,000,000 以下 出境 3 个月内带出·需护照；已开封使用或免税品不适用 tax refund vat tax free 즉시환급 면세 텍스리펀드 退税 免税 免税 退税">
 <div class="fcard-top"><span class="badge badge-shop">购物·优惠</span><span class="fdate">2027-01-02</span></div>
@@ -204,7 +211,7 @@
 <ul class="fbullets"><li>1 次购买 <span class="krw" data-krw="15000">₩15,000</span> 以上</li><li>即时退税：单笔未满 <span class="krw" data-krw="1000000">₩1,000,000</span>·合计 <span class="krw" data-krw="5000000">₩5,000,000</span> 以下</li><li>出境 3 个月内带出·需护照；已开封使用或免税品不适用</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>在“即时退税”店家结账时出示护照，直接以扣除税金后的价格付款（单笔未满 <span class="krw" data-krw="1000000">₩1,000,000</span>、合计 <span class="krw" data-krw="5000000">₩5,000,000</span> 以下）。一般退税则是先付含税价，拿到退税单后在机场·市区退税柜台或自助机办理。对象：停留 6 个月以内的外国人、购买金额 <span class="krw" data-krw="15000">₩15,000</span> 以上、3 个月内带出国。</p>
-<p class="fsrc"><span>出处: 韩国观光公社 VisitKorea 综合指南(2025-10-20) · 外国人游客增值税特例规定(施行 2026-01-02)</span><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2025-10-20 · 2026-01-02 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: 韩国观光公社 VisitKorea 综合指南(2025-10-20) · 外国人游客增值税特例规定(施行 2026-01-02)</span><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2025-10-20</span> · <span class="nw">2026-01-02</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="shop" data-card-id="beauty-play-free" data-search="beauty play（뷰티플레이）— 免费 k-beauty 体验＋ai 色彩鉴定 免费体验·免预约 — 周一~六 10:00–19:00（周日休） 明洞·弘大（首尔）＋釜山 西面 — 政府支援·化妆品研究院运营 免费：部分妆容·皮肤诊断（选一）、自助色彩鉴定·ai 诊断约 5 分钟 明洞店有免费韩服体验；全套妆容·课程需提前预约 beauty play free kbeauty 무료 免費 免费 化妆品 化妝品 한복 韩服 韓服 ai personal color">
 <div class="fcard-top"><span class="badge badge-shop">购物·优惠</span><span class="fdate">2027-01-02</span></div>
@@ -213,7 +220,7 @@
 <ul class="fbullets"><li>明洞·弘大（首尔）＋釜山 西面 — 政府支援·化妆品研究院运营</li><li>免费：部分妆容·皮肤诊断（选一）、自助色彩鉴定·AI 诊断约 5 分钟</li><li>明洞店有免费韩服体验；全套妆容·课程需提前预约</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>Beauty Play 是免费的 K-Beauty 体验馆（保健福祉部支援、化妆品研究院运营）。弘大店：首尔麻浦区 Jandari-ro 16（上水站 1 号出口 462m）— 拍照区·AI 机器·专家色彩诊断。明洞店：首尔中区明洞街 73 3 楼 — 免费韩服体验。两店皆周一~六 10:00–19:00、周日休。</p>
-<p class="fsrc"><span>出处: beautyplay.kr · 首尔观光财团 visitseoul(2026-11-06 修改) · NewsWire(2026-12-02)</span><a href="https://beautyplay.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-11-06 / 2026-12-02 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: beautyplay.kr · 首尔观光财团 visitseoul(2026-11-06 修改) · NewsWire(2026-12-02)</span><a href="https://beautyplay.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-11-06</span> / <span class="nw">2026-12-02</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="shop" data-card-id="studio-people-welcome-event" data-search="studio people 2027 迎新活动 — 写真拍摄折扣 写真 1 张折扣 ₩10,000 — 1/31 前、naver 预约顾客 1 张 ₩10,000·2 张 ₩20,000·3 张 ₩30,000 折扣（1/1–1/31） 写真 1 张 ₩120,000 → ₩110,000 · 2 张 ₩220,000 → ₩200,000 取消：4 天前 100%·3 天前 50% 退款，不可改期 studio people event discount 프로필 할인 折扣 写真 스튜디오피플 웰컴">
 <div class="fcard-top"><span class="badge badge-shop">购物·优惠</span><span class="fdate">2027-01-02</span><span class="ddl" data-end="2027-01-31">~2027-01-31</span></div>
@@ -222,7 +229,7 @@
 <ul class="fbullets"><li>1 张 <span class="krw" data-krw="10000">₩10,000</span>·2 张 <span class="krw" data-krw="20000">₩20,000</span>·3 张 <span class="krw" data-krw="30000">₩30,000</span> 折扣（1/1–1/31）</li><li>写真 1 张 <span class="krw" data-krw="120000">₩120,000</span> → <span class="krw" data-krw="110000">₩110,000</span> · 2 张 <span class="krw" data-krw="220000">₩220,000</span> → <span class="krw" data-krw="200000">₩200,000</span></li><li>取消：4 天前 100%·3 天前 50% 退款，不可改期</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>这是弘大 Studio People 官方价格页公告的 2027 年 1 月迎新活动（1/1~1/31）。限 Naver 预约顾客，2 张起可混搭不同概念。不含妆发。</p>
-<p class="fsrc"><span>出处: Studio People 官方价格页(2027-01-02 确认)</span><a href="https://www.studiopeople.kr/profilecost/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-03-30 페이지 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: Studio People 官方价格页(2027-01-02 确认)</span><a href="https://www.studiopeople.kr/profilecost/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-03-30</span> 페이지 · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="trend" data-card-id="seoul-light-gwanghwamun" data-search="首尔光化门灯光秀 &amp; 光化门市集 光化门灯光节与市集 — 到 1/10，每天 18:00–23:00 首尔光化门灯光秀：媒体立面与灯光雕塑 18:00–23:00 光化门市集：周日~周四 17:30–22:00 · 周五·六 至 22:30 地点：光化门广场（景福宫站 6 号 · 光化门站 7·9 号出口） seoul winter festival light gwanghwamun market christmas 빛축제 광화문 光化门 灯光节 圣诞集市">
 <div class="fcard-top"><span class="badge badge-trend">潮流·活动</span><span class="fdate">2027-01-02</span><span class="ddl" data-end="2027-01-10">~2027-01-10</span></div>
@@ -231,7 +238,7 @@
 <ul class="fbullets"><li>首尔光化门灯光秀：媒体立面与灯光雕塑 18:00–23:00</li><li>光化门市集：周日~周四 17:30–22:00 · 周五·六 至 22:30</li><li>地点：光化门广场（景福宫站 6 号 · 光化门站 7·9 号出口）</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>2026 首尔冬季庆典（서울윈터페스티벌）日程：首尔光化门灯光秀（媒体立面「윤슬, 시간의 수면」）与光化门市集（时间停止的圣诞村）都到 2027-01-10 为止，免费入场。</p>
-<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市文化政策科公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12-28 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市文化政策科公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-12-28</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="trend" data-card-id="seoul-lantern-ddp" data-search="首尔灯节 &amp; seoul light ddp 清溪川灯节与 ddp 媒体立面 — 到 1/31，免费 首尔灯节：清溪川 清溪广场~三一桥 18:00–23:00 seoul light ddp：18:00–22:00（周五·六 至 23:00） 首尔雕塑节（光化门）也到 1/25 lantern festival ddp seoul light cheonggyecheon 빛초롱 ddp 灯节 灯光秀 清溪川">
 <div class="fcard-top"><span class="badge badge-trend">潮流·活动</span><span class="fdate">2027-01-02</span><span class="ddl" data-end="2027-01-31">~2027-01-31</span></div>
@@ -240,7 +247,7 @@
 <ul class="fbullets"><li>首尔灯节：清溪川 清溪广场~三一桥 18:00–23:00</li><li>Seoul Light DDP：18:00–22:00（周五·六 至 23:00）</li><li>首尔雕塑节（光化门）也到 1/25</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>清溪川首尔灯节以韩纸灯与媒体艺术、宝可梦·CookieRun 等角色造型，展到 2027-01-31，每天 18:00–23:00。DDP 的 Seoul Light 为 18:00–22:00（周五·六 至 23:00）。全部免费。</p>
-<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12-28 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-12-28</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
 <article class="fcard" data-cat="trend" data-card-id="seoul-plaza-skate" data-search="首尔广场滑冰场 — 入场费 ₩1,000 首尔广场户外滑冰场 — 入场费 ₩1,000，含器材租借 2026-12-18 ~ 2027-02-09 · 周日~周四 10:00–21:30 · 周五·六 至 00:30 入场费 ₩1,000 含冰鞋·头盔·护膝租借 地点：首尔广场（市厅站 5 号出口） ice rink skate seoul plaza winter 스케이트장 서울광장 滑冰 溜冰 首尔广场">
 <div class="fcard-top"><span class="badge badge-trend">潮流·活动</span><span class="fdate">2027-01-02</span><span class="ddl" data-end="2027-02-09">~2027-02-09</span></div>
@@ -249,7 +256,7 @@
 <ul class="fbullets"><li>2026-12-18 ~ 2027-02-09 · 周日~周四 10:00–21:30 · 周五·六 至 00:30</li><li>入场费 <span class="krw" data-krw="1000">₩1,000</span> 含冰鞋·头盔·护膝租借</li><li>地点：首尔广场（市厅站 5 号出口）</li></ul>
 <details class="fdetails"><summary>查看详情</summary>
 <p>首尔市厅前的首尔广场户外滑冰场。入场费 <span class="krw" data-krw="1000">₩1,000</span>（含冰鞋·头盔·护膝租借），有主场·儿童场·周边店与小吃部。12/24、12/31 延长至次日 01:00。</p>
-<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 2026-12-28 · 页面确认日 2027-01-02</span></p>
+<p class="fsrc"><span>出处: 2026 首尔冬季庆典 官方 · 首尔市公告(修改 2026-12-28)</span><a href="https://winterfestival.co.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">原始公告 <span class="nw">2026-12-28</span> · 页面确认日 <span class="nw">2027-01-02</span></span></p>
 </details></article>
       </div>
     </div>
@@ -275,9 +282,9 @@
         <p class="sec-sub">官方公告回答不了的问题，直接问我们 — 24 小时内确认后整理回复。</p>
       </header>
       <div class="faq-grid" id="faqGrid">
-<article class="faq-item" data-qcat="visa" data-search="电子入境卡现在要用吗？ 2027-01-25（韩国时间）前系统维护，电子表格无法提交。请使用机上或机场入境审查前领取的免费纸质入境卡。持有效 k-eta、ses 自动通关登记者、韩国居留证者免填。 e-arrival card arrival card 입국카드 入境卡 入境卡"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">入境·签证</span><span class="ddl" data-end="2027-01-25">~2027-01-25</span></div><h3 class="faq-q">电子入境卡现在要用吗？</h3><p class="faq-a">2027-01-25（韩国时间）前系统维护，电子表格无法提交。请使用机上或机场入境审查前领取的免费纸质入境卡。持有效 K-ETA、SES 自动通关登记者、韩国居留证者免填。</p><p class="fsrc"><span>出处: e-Arrival Card 官方公告(2027-01-01)</span><a href="https://www.e-arrivalcard.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">页面确认日 2027-01-02</span></p></article>
-<article class="faq-item" data-qcat="living" data-search="即时退税（免税）从多少开始？ 1 次购买 ₩15,000 以上即可。即时退税需单笔未满 ₩1,000,000、入境后合计 ₩5,000,000 以下，并在出境 3 个月内带出，需护照。 tax refund vat 즉시환급 면세 退税 免税 免税 退税"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">生活·其他</span></div><h3 class="faq-q">即时退税（免税）从多少开始？</h3><p class="faq-a">1 次购买 <span class="krw" data-krw="15000">₩15,000</span> 以上即可。即时退税需单笔未满 <span class="krw" data-krw="1000000">₩1,000,000</span>、入境后合计 <span class="krw" data-krw="5000000">₩5,000,000</span> 以下，并在出境 3 个月内带出，需护照。</p><p class="fsrc"><span>出处: 韩国观光公社 VisitKorea · 增值税特例规定(施行 2026-01-02)</span><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">页面确认日 2027-01-02</span></p></article>
-<article class="faq-item" data-qcat="living" data-search="什么是 no kids zone（노키즈존）？ 韩国部分咖啡厅·餐厅限制幼儿同行的店铺自身运营政策。不是法律禁止制度，会在门口告示或地图应用上标示。带孩子访问前先确认店内告示。 no kids zone 노키즈존 禁止儿童 儿童禁入"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">生活·其他</span></div><h3 class="faq-q">什么是 No Kids Zone（노키즈존）？</h3><p class="faq-a">韩国部分咖啡厅·餐厅限制幼儿同行的店铺自身运营政策。不是法律禁止制度，会在门口告示或地图应用上标示。带孩子访问前先确认店内告示。</p><p class="fsrc"><span>出处: 店铺告示·地图应用标示为准(2027-01-02 确认)</span><span class="fmeta-dates">页面确认日 2027-01-02</span></p></article>
+<article class="faq-item" data-qcat="visa" data-search="电子入境卡现在要用吗？ 2027-01-25（韩国时间）前系统维护，电子表格无法提交。请使用机上或机场入境审查前领取的免费纸质入境卡。持有效 k-eta、ses 自动通关登记者、韩国居留证者免填。 e-arrival card arrival card 입국카드 入境卡 入境卡"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">入境·签证</span><span class="ddl" data-end="2027-01-25">~2027-01-25</span></div><h3 class="faq-q">电子入境卡现在要用吗？</h3><p class="faq-a">2027-01-25（韩国时间）前系统维护，电子表格无法提交。请使用机上或机场入境审查前领取的免费纸质入境卡。持有效 K-ETA、SES 自动通关登记者、韩国居留证者免填。</p><p class="fsrc"><span>出处: e-Arrival Card 官方公告(<span class="nw">2027-01-01</span>)</span><a href="https://www.e-arrivalcard.go.kr/" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">页面确认日 <span class="nw">2027-01-02</span></span></p></article>
+<article class="faq-item" data-qcat="living" data-search="即时退税（免税）从多少开始？ 1 次购买 ₩15,000 以上即可。即时退税需单笔未满 ₩1,000,000、入境后合计 ₩5,000,000 以下，并在出境 3 个月内带出，需护照。 tax refund vat 즉시환급 면세 退税 免税 免税 退税"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">生活·其他</span></div><h3 class="faq-q">即时退税（免税）从多少开始？</h3><p class="faq-a">1 次购买 <span class="krw" data-krw="15000">₩15,000</span> 以上即可。即时退税需单笔未满 <span class="krw" data-krw="1000000">₩1,000,000</span>、入境后合计 <span class="krw" data-krw="5000000">₩5,000,000</span> 以下，并在出境 3 个月内带出，需护照。</p><p class="fsrc"><span>出处: 韩国观光公社 VisitKorea · 增值税特例规定(施行 <span class="nw">2026-01-02</span>)</span><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" target="_blank" rel="noopener">官方公告 ↗</a><span class="fmeta-dates">页面确认日 <span class="nw">2027-01-02</span></span></p></article>
+<article class="faq-item" data-qcat="living" data-search="什么是 no kids zone（노키즈존）？ 韩国部分咖啡厅·餐厅限制幼儿同行的店铺自身运营政策。不是法律禁止制度，会在门口告示或地图应用上标示。带孩子访问前先确认店内告示。 no kids zone 노키즈존 禁止儿童 儿童禁入"><span class="faq-badge">OFFICIAL FAQ</span><div class="fcard-top"><span class="badge badge-news">生活·其他</span></div><h3 class="faq-q">什么是 No Kids Zone（노키즈존）？</h3><p class="faq-a">韩国部分咖啡厅·餐厅限制幼儿同行的店铺自身运营政策。不是法律禁止制度，会在门口告示或地图应用上标示。带孩子访问前先确认店内告示。</p><p class="fsrc"><span>出处: 店铺告示·地图应用标示为准(<span class="nw">2027-01-02</span> 确认)</span><span class="fmeta-dates">页面确认日 <span class="nw">2027-01-02</span></span></p></article>
       </div>
       <p class="feed-empty" id="faqCatNote" hidden>这个分类目前没有官方 FAQ — 欢迎在下方留下第一个问题。</p>
       <div class="qna-board">
@@ -389,13 +396,13 @@
     <p class="foot-legal">不受理范围：医疗美容·整形外科·医院·韩医院、就业中介、不动产中介、旅行业交易。</p>
     <p class="foot-note">价格为各商家公开价目整理（页面确认日 2027-01-02），实际价格因分店·选项·时段而异，以现场公告为准。汇率以页面上方即时汇率为准。</p>
     <div class="foot-bot">
-      <span>© 2027 Withmate Edu（위드메이트에듀）·营业登记 585-66-00773·withmate.korea@gmail.com</span>
+      <span>© 2027 Withmate Edu（위드메이트에듀）·营业登记 <span class="nw">585-66-00773</span>·withmate.korea@gmail.com</span>
       <span><a href="/partner/">/partner/</a></span>
     </div>
   </div>
 </footer>
 
 <script src="/analytics.js" defer></script>
-<script src="/assets/platform.js?v=3" defer></script>
+<script src="/assets/platform.js?v=4" defer></script>
 </body>
 </html>
