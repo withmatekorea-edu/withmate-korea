@@ -5,7 +5,10 @@
       "id": "earrival-card-extension-2027-01-25",
       "date": "2027-01-01",
       "pin": 1,
+      "endDate": "2027-01-25",
       "url": "https://www.e-arrivalcard.go.kr/",
+      "sourceDate": "2027-01-01",
+      "keywords": "e-arrival card arrival card paper card immigration 입국카드 入境卡 入境卡 keta",
       "tag": {
         "zh-tw": "入境",
         "zh-cn": "入境",
@@ -17,6 +20,34 @@
         "zh-cn": "韩国电子入境卡维护延长至 2027-01-25 — 期间请填免费纸质入境卡",
         "en": "Korea e-Arrival Card maintenance extended to Jan 25, 2027 — use the free paper card",
         "ko": "한국 전자입국카드(e-Arrival Card) 점검 2027-01-25까지 연장 — 기간 중 무료 종이 입국카드 작성"
+      },
+      "conclusion": {
+        "zh-tw": "1/25 前電子入境卡停用 → 改填免費紙本入境卡",
+        "zh-cn": "1/25 前电子入境卡停用 → 改填免费纸质入境卡",
+        "en": "e-Arrival Card paused until 1/25 → use the free paper card",
+        "ko": "1/25까지 전자입국카드 중단 → 무료 종이 입국카드 작성"
+      },
+      "bullets": {
+        "zh-tw": [
+          "維護延長至 2027-01-25（韓國時間）— 維護期間電子版無法提交",
+          "機上或入境審查前領取免費紙本卡；先截圖第一晚住宿的英文名稱・地址・電話",
+          "持有效 K-ETA、SES 自動通關或韓國居留證者免填"
+        ],
+        "zh-cn": [
+          "维护延长至 2027-01-25（韩国时间）— 维护期间电子版无法提交",
+          "机上或入境审查前领取免费纸质卡；先截图第一晚住宿的英文名称·地址·电话",
+          "持有效 K-ETA、SES 自动通关或韩国居留证者免填"
+        ],
+        "en": [
+          "Maintenance now runs to Jan 25, 2027 (KST) — the e-form cannot be submitted",
+          "Pick up a free paper card on board or at the airport; screenshot your first hotel's English name, address and phone",
+          "Valid K-ETA, registered SES automated immigration or a Korean residence card = not needed"
+        ],
+        "ko": [
+          "점검 2027-01-25(한국시간)까지 연장 — 기간 중 전자 양식 제출 불가",
+          "기내·공항에서 무료 종이 카드 작성. 첫 숙소 영문 이름·주소·전화 미리 캡처",
+          "유효 K-ETA·SES 자동출입국·한국 거류증 소지자는 면제"
+        ]
       },
       "summary": {
         "zh-tw": "原定 1/6 恢復，官方公告再延 19 天至 1/25（韓國時間）。維護期間電子版無法填寫，請在機上或入境審查前領取免費紙本卡。持有效 K-ETA、已完成 SES 自動通關或持韓國居留證者免填；台灣・香港・澳門的 K-ETA 免申請延長至 2027-12-31，但「免申請」不等於持有有效 K-ETA，維護期間仍要填紙本卡。出發前先截圖第一晚住宿的英文名稱、地址與電話，並帶一支原子筆。",
@@ -36,6 +67,8 @@
       "date": "2027-01-02",
       "pin": 2,
       "url": "https://www.visa.go.kr/",
+      "sourceDate": "2027-01-02",
+      "keywords": "visa grant notice visa.go.kr kvac immigration 사증발급확인서 签证 簽證 签证发放确认书",
       "tag": {
         "zh-tw": "簽證",
         "zh-cn": "签证",
@@ -47,6 +80,34 @@
         "zh-cn": "visa.go.kr《签证签发确认书》下载不了？3 个解法与官网现状",
         "en": "Can't download your Visa Grant Notice? What changed on visa.go.kr and 3 ways to solve it",
         "ko": "visa.go.kr 사증발급확인서 다운로드 오류 — 해결법 3가지와 현재 상황"
+      },
+      "conclusion": {
+        "zh-tw": "簽證發給確認書下載受阻 → 3 個解法",
+        "zh-cn": "签证签发确认书下载受阻 → 3 个解法",
+        "en": "Visa Grant Notice download blocked → 3 ways around it",
+        "ko": "사증발급확인서 다운로드 제한 → 해결 3가지"
+      },
+      "bullets": {
+        "zh-tw": [
+          "2026-12-14 未經授權存取後改為會員制 — 簽證本身沒有失效",
+          "① 向原遞件的使館・KVAC 詢問 ② 信箱・相簿・下載夾找已收到的 PDF ③ 出發前備好列印本",
+          "自稱入出境機關、要求點連結或給個資的電話・簡訊不要理"
+        ],
+        "zh-cn": [
+          "2026-12-14 未授权访问后改为会员制 — 签证本身没有失效",
+          "① 向原递交的使领馆·KVAC 询问 ② 邮箱·相册·下载夹找已收到的 PDF ③ 出发前备好打印件",
+          "自称出入境机关、要求点链接或给个人信息的电话·短信不要理"
+        ],
+        "en": [
+          "After unauthorised access on Dec 14, 2026, visa.go.kr moved to members-only — your visa itself is not cancelled",
+          "① Ask the embassy or KVAC where you applied ② Search your email, gallery and downloads for a PDF you already got ③ Pack a printed copy before you fly",
+          "Ignore calls or texts claiming to be immigration that ask you to click a link or share details"
+        ],
+        "ko": [
+          "2026-12-14 무단 접근 이후 회원제로 전환 — 비자가 취소된 것은 아님",
+          "① 접수한 영사관·KVAC에 문의 ② 이메일·앨범·다운로드 폴더에서 이미 받은 PDF 찾기 ③ 출발 전 출력본 준비",
+          "출입국 기관을 사칭하는 링크 클릭·개인정보 요구 전화·문자에 응하지 않기"
+        ]
       },
       "summary": {
         "zh-tw": "2026-12-14 官網遭外部未經授權存取後，visa.go.kr 改為會員制並限制非會員查詢進度與列印《簽證發給確認書》（12-22 會員制公告、12-23 個資外洩確認、12-31 電子表格 e-Form 使用限制）。簽證本身沒有失效。解法：① 聯絡原遞件的駐外館或簽證申請中心（KVAC）補發、查詢；② 找申請時的 E-mail、手機相簿、下載資料夾，已下載的 PDF 仍可列印；③ 出發前備好確認書列印本、護照與原子筆。個人會員註冊依公告原預計 12 月底開放，是否已開放請以官網公告為準；自稱入出境機關、要求點連結或給個資的電話與簡訊一律不要理。",
@@ -66,6 +127,8 @@
       "date": "2027-01-02",
       "pin": 3,
       "url": "https://www.arex.or.kr/",
+      "sourceDate": "2026-12",
+      "keywords": "airport arex bus luggage storage t-money climate card 공항 짐보관 机场 行李 寄放 寄物",
       "tag": {
         "zh-tw": "交通",
         "zh-cn": "交通",
@@ -74,13 +137,41 @@
       },
       "title": {
         "zh-tw": "仁川・金浦機場交通與行李寄放：費用與加價注意事項",
-        "zh-cn": "仁川·金浦机场交通与行李寄存：费用与加价注意事项",
+        "zh-cn": "仁川·金浦机场交通与行李寄存：费用与附加费注意事项",
         "en": "Incheon & Gimpo airports: transport and luggage storage fares, plus the surcharges to check",
         "ko": "인천·김포공항 교통·짐 보관 요금과 추가금 체크포인트"
       },
+      "conclusion": {
+        "zh-tw": "機場交通・行李寄放費用一次看 + 加價注意",
+        "zh-cn": "机场交通·行李寄存费用一次看 + 附加费注意",
+        "en": "Airport transport & luggage fares at a glance + surcharges",
+        "ko": "공항 교통·짐 보관 요금 한눈에 + 추가금 주의"
+      },
+      "bullets": {
+        "zh-tw": [
+          "AREX 直達 ₩13,000（不能用 T-money）・普通列車 ₩4,750–5,350・機場巴士 ₩16,000–18,000",
+          "氣候同行卡不能從機場站出發、也不能搭機場巴士；一次性卡 +₩100",
+          "行李寄放：仁川 T1 짐캐리・T2 한진택배 24h ₩5,000–10,000・地鐵 또타라커 4h ₩2,200–4,400"
+        ],
+        "zh-cn": [
+          "AREX 直达 ₩13,000（不能用 T-money）·普通列车 ₩4,750–5,350·机场大巴 ₩16,000–18,000",
+          "气候同行卡不能从机场站出发、也不能坐机场大巴；一次性卡 +₩100",
+          "行李寄存：仁川 T1 짐캐리·T2 한진택배 24h ₩5,000–10,000·地铁 또타라커 4h ₩2,200–4,400"
+        ],
+        "en": [
+          "AREX Express ₩13,000 (no T-money) · all-stop ₩4,750–5,350 · airport bus ₩16,000–18,000",
+          "The Climate Card cannot start at the airport or be used on airport buses; a one-time card costs +₩100",
+          "Luggage: Incheon T1 짐캐리 / T2 한진택배 24h ₩5,000–10,000; Metro 또타라커 4h ₩2,200–4,400"
+        ],
+        "ko": [
+          "AREX 직통 ₩13,000(T-money 불가) · 일반열차 ₩4,750–5,350 · 공항버스 ₩16,000–18,000",
+          "기후동행카드는 공항역 출발·공항버스 사용 불가, 1회용 카드 +₩100",
+          "짐 보관: 인천 T1 짐캐리·T2 한진택배 24h ₩5,000–10,000 · 지하철 또타라커 4h ₩2,200–4,400"
+        ]
+      },
       "summary": {
         "zh-tw": "AREX 直達列車 ₩13,000（T1 43 分・T2 51 分，不能用 T-money）；普通列車 T1 ₩4,750・T2 ₩5,350（弘大・孔德 ₩4,650，一次性交通卡 +₩100）；機場巴士一般 ₩17,000・KAL ₩18,000・經金浦機場 6003・6014 ₩16,000，深夜有 N6000・N6002・N6701・N6703。加價注意：氣候同行卡不能從機場站出發，也不能搭機場巴士；沒帶 T-money 買一次性卡多 ₩100（押金 ₩500 可退）。行李寄放：仁川 T1「짐캐리」24 小時 ₩5,000–10,000（依最長邊）・T2「한진택배」24 小時 ₩5,000–10,000（T1 沒有 한진택배，兩邊不能互領）・首爾地鐵「또타라커」平日 4 小時 ₩2,200–4,400，超時每小時加收。",
-        "zh-cn": "AREX 直达列车 ₩13,000（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 ₩4,750·T2 ₩5,350（弘大·孔德 ₩4,650，一次性交通卡 +₩100）；机场大巴一般 ₩17,000·KAL ₩18,000·经金浦机场 6003·6014 ₩16,000，深夜有 N6000·N6002·N6701·N6703。加价注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 ₩100（押金 ₩500 可退）。行李寄存：仁川 T1「짐캐리」24 小时 ₩5,000–10,000（按最长边）·T2「한진택배」24 小时 ₩5,000–10,000（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 ₩2,200–4,400，超时每小时加收。",
+        "zh-cn": "AREX 直达列车 ₩13,000（T1 43 分钟·T2 51 分钟，不能用 T-money）；普通列车 T1 ₩4,750·T2 ₩5,350（弘大·孔德 ₩4,650，一次性交通卡 +₩100）；机场大巴一般 ₩17,000·KAL ₩18,000·经金浦机场 6003·6014 ₩16,000，深夜有 N6000·N6002·N6701·N6703。附加费注意：气候同行卡不能从机场站出发，也不能坐机场大巴；没带 T-money 买一次性卡多 ₩100（押金 ₩500 可退）。行李寄存：仁川 T1「짐캐리」24 小时 ₩5,000–10,000（按最长边）·T2「한진택배」24 小时 ₩5,000–10,000（T1 没有 한진택배，两边不能互领）·首尔地铁「또타라커」平日 4 小时 ₩2,200–4,400，超时每小时加收。",
         "en": "AREX Express ₩13,000 (T1 43 min, T2 51 min; T-money not accepted); All-stop T1 ₩4,750 / T2 ₩5,350 (Hongdae · Gongdeok ₩4,650; one-time card +₩100); airport bus ₩17,000, KAL ₩18,000, via Gimpo 6003 · 6014 ₩16,000, late-night N6000 · N6002 · N6701 · N6703. Surcharges to know: the Climate Card cannot start at the airport or be used on airport buses; without a T-money card a single-use ticket costs ₩100 more (₩500 deposit refundable). Luggage storage: Incheon T1 '짐캐리' 24h ₩5,000–10,000 (by longest side); T2 '한진택배' 24h ₩5,000–10,000 (not at T1, and the two cannot collect for each other); Seoul Metro '또타라커' weekdays 4h ₩2,200–4,400, then hourly charges apply.",
         "ko": "AREX 직통열차 ₩13,000(T1 43분·T2 51분, T-money 사용 불가), 일반열차 T1 ₩4,750·T2 ₩5,350(홍대·공덕 ₩4,650, 1회용 교통카드 +₩100), 공항버스 일반 ₩17,000·KAL ₩18,000·김포공항 경유 6003·6014 ₩16,000, 심야 N6000·N6002·N6701·N6703. 추가금 주의: 기후동행카드는 공항역 출발과 공항버스에서 쓸 수 없고, T-money가 없으면 1회용 카드에 ₩100가 더 붙습니다(보증금 ₩500 환급). 짐 보관: 인천 T1 짐캐리 24시간 ₩5,000–10,000(가장 긴 변 기준), T2 한진택배 24시간 ₩5,000–10,000(T1에는 한진택배가 없고, 두 곳은 서로 찾을 수 없음), 서울 지하철 또타라커 평일 4시간 ₩2,200–4,400, 초과 시 시간당 추가."
       },
