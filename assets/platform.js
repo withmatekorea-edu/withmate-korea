@@ -77,10 +77,29 @@
     if (cur === 'CNY' && FX) return '¥' + fmtInt(krw * FX.CNY);
     return '₩' + fmtInt(krw);
   }
+  function rangeText(lo, hi) {
+    if (cur === 'TWD' && FX) {
+      var a = fmtInt(lo * FX.TWD), b = fmtInt(hi * FX.TWD);
+      return a === b ? 'NT$' + a : 'NT$' + a + '–' + b;
+    }
+    if (cur === 'CNY' && FX) {
+      var c = fmtInt(lo * FX.CNY), d = fmtInt(hi * FX.CNY);
+      return c === d ? '¥' + c : '¥' + c + '–' + d;
+    }
+    return null;
+  }
   function applyCurrency() {
     Array.prototype.forEach.call(document.querySelectorAll('[data-krw]'), function (n) {
       var v = Number(n.getAttribute('data-krw'));
       if (!isNaN(v)) n.textContent = priceText(v);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-krw-min]'), function (n) {
+      var lo = Number(n.getAttribute('data-krw-min'));
+      var hi = Number(n.getAttribute('data-krw-max'));
+      if (isNaN(lo) || isNaN(hi)) return;
+      var t = rangeText(lo, hi);
+      if (t) n.textContent = t;
+      else n.textContent = n.getAttribute('data-krw-raw') || ('₩' + fmtInt(lo) + '–' + fmtInt(hi));
     });
     Array.prototype.forEach.call(document.querySelectorAll('.cur-toggle [data-cur]'), function (b) {
       var on = b.getAttribute('data-cur') === cur;
@@ -214,20 +233,27 @@
         hi += Number(cb.getAttribute('data-add-max')) || 0;
       }
     });
+    if (hi < lo) { var t = lo; lo = hi; hi = t; }
     var outEl = c.querySelector('.calc-out');
     var fxEl = c.querySelector('.calc-fx');
+    function money(a, b, code) {
+      var p = code === 'TWD' ? 'NT$' : (code === 'CNY' ? '¥' : '₩');
+      var rate = code === 'KRW' ? 1 : (FX ? FX[code] : null);
+      if (!rate) return null;
+      var s1 = fmtInt(a * rate), s2 = fmtInt(b * rate);
+      return s1 === s2 ? p + s1 : p + s1 + ' – ' + p + s2;
+    }
     if (outEl) {
-      if (cur === 'TWD' && FX) outEl.textContent = 'NT$' + fmtInt(lo * FX.TWD) + ' – NT$' + fmtInt(hi * FX.TWD);
-      else if (cur === 'CNY' && FX) outEl.textContent = '¥' + fmtInt(lo * FX.CNY) + ' – ¥' + fmtInt(hi * FX.CNY);
-      else outEl.textContent = '₩' + fmtInt(lo) + ' – ₩' + fmtInt(hi);
+      var code = (FX && (cur === 'TWD' || cur === 'CNY')) ? cur : 'KRW';
+      outEl.textContent = money(lo, hi, code) || money(lo, hi, 'KRW');
     }
     if (fxEl) {
       if (FX && cur === 'KRW') {
         fxEl.hidden = false;
-        fxEl.textContent = '≈ NT$' + fmtInt(lo * FX.TWD) + '–' + fmtInt(hi * FX.TWD) + ' · ≈ ¥' + fmtInt(lo * FX.CNY) + '–' + fmtInt(hi * FX.CNY);
+        fxEl.textContent = '≈ ' + money(lo, hi, 'TWD') + ' · ≈ ' + money(lo, hi, 'CNY');
       } else if (FX) {
         fxEl.hidden = false;
-        fxEl.textContent = '≈ ₩' + fmtInt(lo) + ' – ₩' + fmtInt(hi);
+        fxEl.textContent = '≈ ' + money(lo, hi, 'KRW');
       } else {
         fxEl.hidden = true;
         fxEl.textContent = '';
@@ -388,6 +414,22 @@
   function escHtml(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  /* wrap ₩ amounts (single or a full range) in convertible spans, same markup the builder writes */
+  var KRW_AMT_RE = /₩([0-9][0-9,]*)(?:(\s*[–~]\s*)(₩?)([0-9][0-9,]*))?/g;
+  function krwifyHtml(escaped) {
+    return String(escaped).replace(KRW_AMT_RE, function (m, a, sep, won2, b) {
+      var lo = Number(a.replace(/,/g, ''));
+      if (sep != null) {
+        var hi = Number(b.replace(/,/g, ''));
+        if (hi >= lo) {
+          var inner = '₩' + a + sep + (won2 || '') + b;
+          return '<span class="krw krw-rng" data-krw-min="' + lo + '" data-krw-max="' + hi + '" data-krw-raw="' + inner + '">' + inner + '</span>';
+        }
+        return '<span class="krw" data-krw="' + lo + '">₩' + a + '</span>' + sep + (won2 || '') + b;
+      }
+      return '<span class="krw" data-krw="' + lo + '">₩' + a + '</span>';
+    });
+  }
   function pick(v, lg) {
     if (!v) return '';
     if (typeof v === 'string') return v;
@@ -403,16 +445,16 @@
     h += '<div class="fcard-top"><span class="badge badge-news">' + escHtml(tag) + '</span><span class="fdate">' + escHtml(it.date || '') + '</span>';
     if (it.endDate) h += '<span class="ddl" data-end="' + escHtml(it.endDate) + '">~' + escHtml(it.endDate) + '</span>';
     h += '</div>';
-    h += '<h3 class="fcard-title">' + escHtml(title) + '</h3>';
-    h += '<p class="concl">' + escHtml(concl) + '</p>';
+    h += '<h3 class="fcard-title">' + krwifyHtml(escHtml(title)) + '</h3>';
+    h += '<p class="concl">' + krwifyHtml(escHtml(concl)) + '</p>';
     if (sums.length) {
       h += '<ul class="fbullets">';
-      sums.forEach(function (b) { h += '<li>' + escHtml(b) + '</li>'; });
+      sums.forEach(function (b) { h += '<li>' + krwifyHtml(escHtml(b)) + '</li>'; });
       h += '</ul>';
     }
     h += '<details class="fdetails"><summary>' + escHtml(I18N.details || 'Details') + '</summary>';
-    h += '<p>' + escHtml(pick(it.summary, lg)) + '</p>';
-    h += '<p class="fsrc"><span>' + escHtml((I18N.source || 'Source') + ': ' + src) + '</span>';
+    h += '<p>' + krwifyHtml(escHtml(pick(it.summary, lg))) + '</p>';
+    h += '<p class="fsrc"><span>' + krwifyHtml(escHtml((I18N.source || 'Source') + ': ' + src)) + '</span>';
     if (it.url) h += '<a href="' + escHtml(it.url) + '" target="_blank" rel="noopener">' + escHtml(I18N.more || 'Official notice') + ' ↗</a>';
     h += '<span class="fmeta-dates">' + escHtml((I18N.srcDate || 'Original notice') + ' ' + (it.sourceDate || it.date || '') + ' · ' + (I18N.checked || 'Page checked') + ' ' + (I18N.updated || '2027-01-02')) + '</span>';
     h += '</p></details></article>';
@@ -439,6 +481,7 @@
     void anchor; void beforeNode;
     updateDdl();
     applyFeed();
+    applyCurrency();
   }
 
   function restoreCurated(groups) {
@@ -470,8 +513,8 @@
     var catLabel = (I18N.cats && I18N.cats[it.category]) || it.category || '';
     var h = '<article class="qna-item" data-qcat="' + escHtml(it.category || 'living') + '" data-search="' + escHtml((q + ' ' + a + ' ' + nick + ' ' + catLabel).toLowerCase()) + '">';
     h += '<div class="fcard-top"><span class="badge badge-news">' + escHtml(catLabel) + '</span><span class="fdate">' + escHtml(it.date || '') + '</span></div>';
-    h += '<p class="q">' + escHtml(q) + '</p><p class="fdate">— ' + escHtml(nick) + '</p>';
-    if (a) h += '<p class="a">' + escHtml(a) + '</p>';
+    h += '<p class="q">' + krwifyHtml(escHtml(q)) + '</p><p class="fdate">— ' + escHtml(nick) + '</p>';
+    if (a) h += '<p class="a">' + krwifyHtml(escHtml(a)) + '</p>';
     h += '</article>';
     return h;
   }
@@ -485,6 +528,7 @@
         var qe = document.getElementById('qnaEmpty');
         if (qe) qe.hidden = true;
         applyFeed();
+        applyCurrency();
       }).catch(function () {});
   }
 
