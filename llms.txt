@@ -30,7 +30,7 @@
 - Nails & brows: six shops with published gel (₩29,000–70,000), monthly art, extension, brow wax (₩28,000–35,000) and lash lift prices.
 - Waxing & skincare: published salon menus and medians across 182 shops (brow ₩22,000, underarm ₩20,000, Brazilian ₩60,000, full legs ₩85,000); non-medical esthetic salons only.
 - eSIM & telecom: KT · SK Telecom · LG U+ visitor eSIM (5 days ₩27,500 · 7 days ₩35,000 · 10 days ₩38,500), Airalo, eSiM Bank lowest, KT pocket Wi-Fi, Discover Seoul Pass.
-- Currency toggle KRW / TWD / CNY uses the live exchange rate; if the rate API fails only KRW is shown.
+- Currency toggle KRW / TWD / CNY / USD uses the live exchange rate; if the rate API fails only KRW is shown.
 
 ## Transport guide (/transport/)
 1. Taxi fares by city — Seoul ₩4,800 (1.6 km, night 22–04 +20–40%), Busan ₩4,800 (2 km, 23–04 +20–30%), Jeju ₩4,300 (2 km, 23–04 +20%), Incheon ₩4,800 (1.6 km).
