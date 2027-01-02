@@ -119,12 +119,20 @@
     });
   }
   var fxPromise = null;
+  var fxAsOf = '';
+  function kstStamp(d) {
+    /* yyyy-mm-dd hh:mm in KST regardless of the visitor's timezone */
+    var t = new Date(d.getTime() + (9 * 60 + d.getTimezoneOffset()) * 60000);
+    function p2(n) { return (n < 10 ? '0' : '') + n; }
+    return t.getFullYear() + '-' + p2(t.getMonth() + 1) + '-' + p2(t.getDate()) + ' ' + p2(t.getHours()) + ':' + p2(t.getMinutes());
+  }
   function loadFx() {
     if (fxPromise) return fxPromise;
     fxPromise = fetch('https://open.er-api.com/v6/latest/KRW').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       var r = d && d.rates;
       if (r && r.TWD && r.CNY && r.USD) {
         FX = { TWD: r.TWD, CNY: r.CNY, USD: r.USD };
+        fxAsOf = kstStamp(new Date());
         document.documentElement.setAttribute('data-fx', '1');
         return FX;
       }
@@ -191,6 +199,7 @@
             if (i > 0) g.appendChild(el('span', 'live-sep', '·'));
             g.appendChild(el('span', 'live-fx-item', p));
           });
+          g.appendChild(el('span', 'live-fx-asof', (I18N.fxAsOf || 'Rate as of') + ' ' + fxAsOf));
           inner.appendChild(g);
         }
         lb.hidden = false;
@@ -430,6 +439,10 @@
       return '<span class="krw" data-krw="' + lo + '">₩' + a + '</span>';
     });
   }
+  function shortTs(ts) {
+    var m = String(ts || '').match(/^\d{4}-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+    return m ? (m[1] + '-' + m[2] + ' ' + m[3] + ':' + m[4]) : String(ts || '');
+  }
   function pick(v, lg) {
     if (!v) return '';
     if (typeof v === 'string') return v;
@@ -444,6 +457,7 @@
     h += '<article class="fcard" data-cat="news" data-news="1" data-news-id="' + escHtml(it.id) + '" data-search="' + escHtml(search) + '">';
     h += '<div class="fcard-top"><span class="badge badge-news">' + escHtml(tag) + '</span><span class="fdate">' + escHtml(it.date || '') + '</span>';
     if (it.endDate) h += '<span class="ddl" data-end="' + escHtml(it.endDate) + '">~' + escHtml(it.endDate) + '</span>';
+    if (it.updatedAt) h += '<span class="fupd">' + escHtml((I18N.updLabel || 'Updated') + ' ' + shortTs(it.updatedAt)) + '</span>';
     h += '</div>';
     h += '<h3 class="fcard-title">' + krwifyHtml(escHtml(title)) + '</h3>';
     h += '<p class="concl">' + krwifyHtml(escHtml(concl)) + '</p>';
@@ -463,9 +477,11 @@
   function renderNews(data) {
     if (!grid || !data || !Array.isArray(data.items) || !data.items.length) return;
     var items = data.items.slice().sort(function (a, b) {
-      var p = (a.pin || 99) - (b.pin || 99);
-      if (p !== 0) return p;
-      return String(b.date || '').localeCompare(String(a.date || ''));
+      /* newest verification time first; pin only breaks ties */
+      var ta = String(a.updatedAt || a.date || ''), tb = String(b.updatedAt || b.date || '');
+      var t = tb.localeCompare(ta);
+      if (t !== 0) return t;
+      return (a.pin || 99) - (b.pin || 99);
     });
     var firstNews = grid.querySelector('[data-news="1"]');
     var anchor = firstNews ? firstNews.parentNode : null;
